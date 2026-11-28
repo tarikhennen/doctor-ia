@@ -7,3 +7,4 @@ U090 | https://univ-jfc.fr/sites/default/files/2025-11/Charte%20IA%202025_0.pdf
 U099 | https://mon-ent-etudiant.univ-lemans.fr/fr/mon-actu/agenda-2025/octobre-2025/charte-ia.html
 U090 | http://univ-jfc.fr/sites/default/files/2025-11/CharteIA_INUC_V1_202509.pdf
 U090 | http://numerique.univ-jfc.fr/sites/numerique.univ-jfc.fr/files/Charte%20IA%202025_1.pdf
+# Relance du 2026-11-28
