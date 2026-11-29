@@ -1,0 +1,733 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L'IA en doctorat</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Synthèse des dispositions adoptées par les universités françaises entre 2023 et 2026 sur l'usage de l'IA générative en doctorat, à partir d'un recensement de 143 documents.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap">
+<style>
+/* Mise en page : article long format, colonne de lecture de 68ch, figures en pleine largeur jusqu'à 1040px. Charte Cercle IA. */
+:root {
+  --ink-deep: #0d1a16;
+  --ink-deep-2: #122019;
+  --line-deep: #1e3a2f;
+  --cream: #f0ede6;
+  --accent: #d4793a;
+  --accent-strong: #b8601e;
+  --bg: #f5f2eb;
+  --bg-alt: #edeae1;
+  --surface: #ffffff;
+  --line: #d8d3c7;
+  --fg: #1a2820;
+  --fg-2: #4a5e55;
+  --fg-3: #6f8077;
+  --accent-text: #a8531a;
+  --accent-soft: #f0c9a8;
+  --neutral-mark: #c9c3b5;
+  --neutral-mark-2: #e2ddd1;
+  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1d18; --bg-alt: #13241e; --surface: #172a23; --line: #24443a;
+    --fg: #f0ede6; --fg-2: #c3cbc4; --fg-3: #93a49a;
+    --accent-text: #e59a63; --accent-soft: #7a4a2a;
+    --neutral-mark: #3b5a4f; --neutral-mark-2: #24403a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1d18; --bg-alt: #13241e; --surface: #172a23; --line: #24443a;
+  --fg: #f0ede6; --fg-2: #c3cbc4; --fg-3: #93a49a;
+  --accent-text: #e59a63; --accent-soft: #7a4a2a;
+  --neutral-mark: #3b5a4f; --neutral-mark-2: #24403a;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.7;
+  font-weight: 400;
+}
+a { color: var(--accent-text); text-underline-offset: 3px; }
+a:hover { color: var(--accent-strong); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+.wrap {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.prose { max-width: 68ch; }
+
+/* Hero */
+.hero {
+  background: var(--ink-deep);
+  color: var(--cream);
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + 80px);
+  padding-bottom: 80px;
+  position: relative;
+  overflow: hidden;
+}
+.hero::before {
+  content: "";
+  position: absolute; inset: 0;
+  opacity: .06;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='97' viewBox='0 0 56 97'%3E%3Cpath d='M28 0l28 16v32L28 64 0 48V16zM28 64l28 16v32L28 128 0 112V80z' fill='none' stroke='%23f0ede6' stroke-width='1'/%3E%3C/svg%3E");
+  background-size: 56px 97px;
+  pointer-events: none;
+}
+.hero .wrap { position: relative; }
+.label {
+  font-size: 12px; font-weight: 600; letter-spacing: .15em; text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 16px;
+}
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: clamp(32px, 5.4vw, 60px);
+  line-height: 1.12;
+  margin: 0 0 32px;
+  max-width: 22ch;
+  text-wrap: balance;
+}
+.hero .dek {
+  font-size: clamp(17px, 2vw, 20px);
+  font-weight: 300;
+  line-height: 1.6;
+  color: #c9d1cb;
+  max-width: 60ch;
+  margin: 0 0 32px;
+}
+.meta { font-size: 14px; color: #93a49a; display: flex; flex-wrap: wrap; gap: 8px 32px; }
+.meta span strong { color: var(--cream); font-weight: 500; }
+
+/* Bandeau chiffres */
+.stats {
+  background: var(--ink-deep-2);
+  border-top: 1px solid var(--line-deep);
+  color: var(--cream);
+  padding-block: 48px;
+}
+.stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
+.stat-num {
+  font-family: var(--font-display); font-size: clamp(40px, 5vw, 56px); line-height: 1;
+  color: var(--cream); font-variant-numeric: tabular-nums;
+}
+.stat-num em { font-style: normal; color: var(--accent); }
+.stat-txt { font-size: 14px; color: #b3bfb7; margin-top: 8px; line-height: 1.5; }
+
+/* Corps */
+main { padding-block: 80px; }
+section { margin-bottom: 80px; }
+section.alt { background: var(--bg-alt); padding-block: 80px; margin-bottom: 80px; }
+h2 {
+  font-family: var(--font-display); font-weight: 400;
+  font-size: clamp(28px, 3.4vw, 38px); line-height: 1.2;
+  margin: 0 0 32px; text-wrap: balance; max-width: 26ch;
+}
+h3 { font-size: 18px; font-weight: 600; margin: 48px 0 16px; line-height: 1.4; }
+p { margin: 0 0 16px; }
+.lede { font-size: 20px; line-height: 1.65; color: var(--fg); font-weight: 300; }
+.ref {
+  font-size: 12px; font-weight: 600; vertical-align: super; line-height: 0;
+  text-decoration: none; padding: 0 1px; color: var(--accent-text);
+}
+blockquote {
+  margin: 32px 0; padding: 0 0 0 32px; border-left: 2px solid var(--accent);
+  font-family: var(--font-display); font-style: italic; font-size: clamp(20px, 2.4vw, 24px);
+  line-height: 1.5; color: var(--fg); max-width: 60ch;
+}
+blockquote cite { display: block; margin-top: 16px; font-family: var(--font-body); font-style: normal; font-size: 14px; color: var(--fg-3); }
+.neg { color: var(--accent-text); font-style: italic; font-weight: 600; }
+
+/* Liste "en bref" */
+.brief { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; counter-reset: b; }
+.brief li {
+  counter-increment: b; display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 16px;
+  padding: 16px 0; border-top: 1px solid var(--line);
+}
+.brief li::before {
+  content: counter(b); font-family: var(--font-display); font-size: 28px; line-height: 1.1; color: var(--accent-text);
+}
+.brief strong { font-weight: 600; }
+
+/* Figures */
+figure.fig {
+  margin: 48px 0; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 4px; padding: 32px;
+}
+.fig-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 32px; }
+.fig-title { font-weight: 600; font-size: 17px; margin: 0; line-height: 1.4; max-width: 46ch; }
+.fig-sub { font-size: 14px; color: var(--fg-3); margin: 4px 0 0; }
+figcaption { font-size: 13px; color: var(--fg-3); margin-top: 16px; line-height: 1.55; }
+.chart-box { position: relative; height: 340px; }
+.chart-box.tall { height: 420px; }
+
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; flex-wrap: wrap; }
+.seg button {
+  font: 500 13px/1 var(--font-body); color: var(--fg-2); background: transparent;
+  border: 0; padding: 12px 16px; cursor: pointer; min-height: 44px;
+}
+.seg button + button { border-left: 1px solid var(--line); }
+.seg button[aria-pressed="true"] { background: var(--ink-deep); color: var(--cream); }
+
+/* Waffle */
+.waffle { display: grid; grid-template-columns: repeat(25, minmax(0, 1fr)); gap: 4px; max-width: 640px; }
+.waffle i { display: block; aspect-ratio: 1; border-radius: 2px; background: var(--neutral-mark-2); transition: opacity .2s, transform .2s; max-width: 100%; }
+.waffle i[data-k="oui"] { background: var(--accent); }
+.waffle i[data-k="partiel"] { background: var(--accent-soft); }
+.waffle i[data-k="conf"] { background: var(--neutral-mark); }
+.waffle.focus i { opacity: .18; }
+.waffle.focus i.on { opacity: 1; transform: scale(1.08); }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 32px; }
+.legend button {
+  display: inline-flex; align-items: center; gap: 8px; min-height: 44px;
+  font: 400 14px/1.3 var(--font-body); color: var(--fg-2); background: transparent;
+  border: 1px solid var(--line); border-radius: 4px; padding: 8px 16px; cursor: pointer; text-align: left;
+}
+.legend button[aria-pressed="true"] { border-color: var(--accent); color: var(--fg); }
+.legend b { font-variant-numeric: tabular-nums; font-weight: 600; color: var(--fg); }
+.sw { width: 12px; height: 12px; border-radius: 2px; flex: none; }
+
+/* Spectre des positions */
+.spectrum { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.spectrum button {
+  text-align: left; font: inherit; color: var(--fg); background: var(--bg);
+  border: 1px solid var(--line); border-radius: 4px; padding: 16px; cursor: pointer; min-height: 44px;
+  display: flex; flex-direction: column; gap: 8px;
+}
+.spectrum button[aria-pressed="true"] { border-color: var(--accent); background: var(--surface); box-shadow: inset 0 3px 0 var(--accent); }
+.sp-step { font-size: 11px; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; color: var(--fg-3); }
+.sp-name { font-weight: 600; font-size: 15px; line-height: 1.35; }
+.scale {
+  height: 6px; border-radius: 3px; margin: 16px 0 8px;
+  background: linear-gradient(90deg, var(--ink-deep) 0%, var(--line-deep) 30%, var(--accent-soft) 70%, var(--accent) 100%);
+}
+.scale-lbl { display: flex; justify-content: space-between; font-size: 12px; color: var(--fg-3); }
+.sp-panel { margin-top: 32px; padding-top: 32px; border-top: 1px solid var(--line); min-height: 160px; }
+.sp-panel .who { font-size: 14px; color: var(--fg-3); margin-bottom: 16px; }
+.sp-panel q { font-family: var(--font-display); font-style: italic; font-size: 20px; line-height: 1.5; quotes: "« " " »"; }
+.sp-panel .src { display: block; margin-top: 16px; font-size: 14px; color: var(--fg-3); }
+
+/* Matrice */
+.mx-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+table.mx { border-collapse: collapse; width: 100%; min-width: 860px; font-size: 14px; }
+.mx th, .mx td { border-bottom: 1px solid var(--line); padding: 8px; text-align: center; }
+.mx thead th { vertical-align: bottom; font-weight: 500; font-size: 12px; line-height: 1.3; color: var(--fg-2); }
+.mx thead th button {
+  font: inherit; color: inherit; background: transparent; border: 0; cursor: pointer; padding: 8px 4px;
+  border-radius: 4px; min-height: 44px; width: 100%;
+}
+.mx thead th button[aria-pressed="true"] { background: var(--ink-deep); color: var(--cream); }
+.mx tbody th { text-align: left; font-weight: 500; white-space: nowrap; }
+.mx tbody th small { display: block; font-weight: 400; color: var(--fg-3); font-size: 12px; }
+.mx td .y, .mx td .p { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font-size: 13px; font-weight: 600; }
+.mx td .y { background: var(--accent); color: #fff; }
+.mx td .p { border: 1.5px solid var(--accent); color: var(--accent-text); }
+.mx tfoot td, .mx tfoot th { font-weight: 600; border-bottom: 0; padding-top: 16px; font-variant-numeric: tabular-nums; }
+.mx tfoot th { text-align: left; }
+.mx.colsel td.dim, .mx.colsel th.dim { opacity: .3; }
+.mx.colsel tr.dim { opacity: .3; }
+.mx-status { font-size: 14px; color: var(--fg-2); margin-top: 16px; min-height: 1.7em; }
+
+/* Angles morts */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 32px; }
+.card h3 { margin-top: 0; font-family: var(--font-display); font-weight: 400; font-size: 22px; }
+.card p { font-size: 15px; color: var(--fg-2); margin: 0; }
+
+/* Sources */
+.sources ol { padding-left: 32px; margin: 0; display: grid; gap: 8px; font-size: 15px; color: var(--fg-2); }
+.sources li:target { background: var(--bg-alt); outline: 1px solid var(--accent); border-radius: 2px; }
+.sources h3 { margin-top: 32px; }
+
+footer.end { background: var(--ink-deep); color: #b3bfb7; padding-block: 48px; font-size: 14px; }
+footer.end a { color: var(--accent); }
+
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .spectrum { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  figure.fig { padding: 16px; }
+  .chart-box { height: 300px; }
+  .chart-box.tall { height: 460px; }
+  .waffle { gap: 3px; }
+  main, section.alt { padding-block: 48px; }
+  section, section.alt { margin-bottom: 48px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="label">Recensement · universités françaises · 2023 à 2026</p>
+    <h1>L'usage de l'IA en doctorat dans les universités françaises</h1>
+    <p class="dek">Synthèse des dispositions adoptées entre 2023 et 2026. Ce que les chartes, écoles doctorales et collèges doctoraux demandent aux doctorants, et ce qu'ils laissent encore de côté.</p>
+    <div class="meta">
+      <span>État au <strong>11 novembre 2026</strong></span>
+      <span>Corpus : <strong>143 documents</strong></span>
+      <span>Données ouvertes : <a href="#s25">recensement complet</a></span>
+    </div>
+  </div>
+</header>
+
+<div class="stats" aria-label="Chiffres clés">
+  <div class="wrap stats-grid">
+    <div><div class="stat-num">143</div><div class="stat-txt">documents recensés sur l'IA, publiés depuis janvier 2023</div></div>
+    <div><div class="stat-num">70</div><div class="stat-txt">universités ou établissements universitaires à l'origine de 125 d'entre eux</div></div>
+    <div><div class="stat-num"><em>11</em></div><div class="stat-txt">textes universitaires propres au doctorat, soit 9 % du corpus universitaire</div></div>
+    <div><div class="stat-num">5</div><div class="stat-txt">textes doctoraux à valeur normative : chartes, règlement intérieur, formulaire</div></div>
+  </div>
+</div>
+
+<main>
+  <div class="wrap">
+
+    <section aria-labelledby="t-intro">
+      <div class="prose">
+        <p class="lede">Depuis l'arrivée de ChatGPT fin 2022, les universités françaises ont publié des dizaines de chartes et de guides sur l'IA générative. La plupart visent la licence et le master. Le doctorat, où l'écrit est à la fois la preuve d'une compétence et une contribution à la connaissance, a été traité plus tard et de façon plus dispersée.</p>
+        <p>Cet article présente les résultats d'un recensement de 143 documents publiés entre janvier 2023 et novembre 2026 : 125 émanent de 70 universités ou établissements universitaires, 6 d'autres établissements d'enseignement supérieur et 12 d'instances nationales<a class="ref" href="#s25">[25]</a>. Parmi eux, 29 traitent du doctorat en tout ou partie. Leurs passages consacrés à l'IA ont été lus dans les documents téléchargés.</p>
+        <h2 id="t-intro">Cinq constats</h2>
+        <ol class="brief">
+          <li><div><strong>Il n'existe pas de cadre national propre au doctorat.</strong> Les références nationales restent générales : la fiche de l'Office français de l'intégrité scientifique (Ofis) de février 2024<a class="ref" href="#s18">[18]</a> et la charte-type DemoES publiée par le ministère en septembre 2025<a class="ref" href="#s19">[19]</a>.</div></li>
+          <li><div><strong>Les règles propres au doctorat restent rares.</strong> 11 documents universitaires sur 125 visent spécifiquement le doctorat, dans 8 établissements. 5 seulement ont une portée normative.</div></li>
+          <li><div><strong>Le mouvement est récent.</strong> 10 des 11 textes doctoraux datent de 2025 ou 2026. Les chartes du doctorat intègrent désormais une section IA.</div></li>
+          <li><div><strong>Les textes s'accordent sur la transparence et la responsabilité.</strong> Deux tiers des textes doctoraux lus imposent de déclarer l'usage, autant rappellent que le doctorant reste seul auteur. Aucun ne reconnaît l'IA comme auteur.</div></li>
+          <li><div><strong>Ils divergent sur la rédaction du manuscrit.</strong> Les positions vont de l'interdiction totale à un usage d'assistance déclaré, en passant par l'accord préalable de la direction de thèse.</div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-place">
+      <div class="prose">
+        <h2 id="t-place">Le doctorat, une place encore marginale dans les textes</h2>
+        <p>Sur les 125 documents universitaires, 11 sont propres au doctorat : chartes du doctorat, règlements intérieurs d'écoles doctorales, supports de formation pour doctorants. 18 autres le couvrent en partie, le plus souvent par un volet recherche ou une mention des doctorants. Pour 14 documents, la présence d'un volet doctoral n'a pas pu être vérifiée.</p>
+      </div>
+      <figure class="fig" id="fig-waffle">
+        <div class="fig-head">
+          <div>
+            <p class="fig-title">Place du doctorat dans les 125 documents universitaires</p>
+            <p class="fig-sub">Un carré par document. Cliquez sur une catégorie pour l'isoler.</p>
+          </div>
+        </div>
+        <div class="waffle" id="waffle" role="img" aria-label="125 documents : 11 propres au doctorat, 18 partiels, 14 à confirmer, 82 sans volet doctoral"></div>
+        <div class="legend" id="waffle-legend"></div>
+        <figcaption>Source : recensement des chartes et guides IA des universités françaises, novembre 2026<a class="ref" href="#s25">[25]</a>. « Partiel » : document général avec un volet recherche ou doctorat.</figcaption>
+      </figure>
+      <div class="prose">
+        <p>Les règles du doctorat passent par les écoles doctorales et les chartes du doctorat plutôt que par la charte générale de l'établissement. PSL prévoit ainsi que ses recommandations « peuvent être précisées au niveau des écoles doctorales par le biais de leur règlement intérieur »<a class="ref" href="#s1">[1]</a>. Le collège des écoles doctorales de Normandie juge cette approche par école doctorale la plus pertinente<a class="ref" href="#s7">[7]</a>.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-cal">
+      <div class="prose">
+        <h2 id="t-cal">Un mouvement récent, concentré sur 2025</h2>
+        <p>Les premiers textes de 2023 et 2024 sont des alertes ou des repères provisoires : la fiche de l'Ofis<a class="ref" href="#s18">[18]</a>, les repères de Lyon 2<a class="ref" href="#s22">[22]</a>, la page « L'IA et moi » de Paris 1<a class="ref" href="#s21">[21]</a>. À partir de 2025, les établissements adoptent des chartes votées en conseil d'administration. Pour le doctorat, le décalage avec les chartes générales est d'environ un an.</p>
+      </div>
+      <figure class="fig">
+        <div class="fig-head">
+          <div>
+            <p class="fig-title">Documents universitaires publiés par année</p>
+            <p class="fig-sub">2026 : jusqu'en novembre. 14 documents non datés sont exclus.</p>
+          </div>
+          <div class="seg" role="group" aria-label="Série affichée">
+            <button type="button" data-series="all" aria-pressed="true">Tous les documents</button>
+            <button type="button" data-series="cadre" aria-pressed="false">Cadres d'établissement</button>
+            <button type="button" data-series="doc" aria-pressed="false">Textes doctoraux</button>
+          </div>
+        </div>
+        <div class="chart-box"><canvas id="chart-years" aria-label="Histogramme des documents par année"></canvas></div>
+        <figcaption>« Cadres d'établissement » : premier cadre IA adopté au niveau central (charte, cadre, principes ou lignes directrices). Le collège doctoral normand débat du sujet dès septembre 2023, sans texte adopté. Source : recensement<a class="ref" href="#s25">[25]</a>.</figcaption>
+      </figure>
+      <div class="prose">
+        <p>Trois chartes du doctorat contiennent désormais une section consacrée à l'IA : celle de l'école doctorale de droit de la Sorbonne (2024)<a class="ref" href="#s3">[3]</a>, celle de l'EHESS (2025)<a class="ref" href="#s2">[2]</a> et celle de PSL (2026)<a class="ref" href="#s1">[1]</a>.</p>
+        <p>Rares sont les chartes qui interdisent. L'Université de Rouen précise que la sienne veille « à ne pas prohiber l'usage de l'IA générative »<a class="ref" href="#s20">[20]</a>. Plusieurs établissements reprennent les quatre principes de la charte-type DemoES (curiosité, transparence, précaution, parcimonie) et le disent, comme Perpignan<a class="ref" href="#s23">[23]</a> ou Picardie Jules Verne<a class="ref" href="#s24">[24]</a>.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-who">
+      <div class="prose">
+        <h2 id="t-who">Qui écrit les règles ?</h2>
+        <p>Parmi les 125 documents universitaires, 70 émanent du niveau central (conseils, présidence, services centraux), 43 d'une composante ou d'un service (UFR, IUT, bibliothèque, service de pédagogie) et 12 d'une école ou d'un collège doctoral.</p>
+      </div>
+      <figure class="fig">
+        <div class="fig-head">
+          <div>
+            <p class="fig-title">Origine des 125 documents universitaires</p>
+            <p class="fig-sub">Survolez ou touchez un segment pour le détail.</p>
+          </div>
+        </div>
+        <div class="chart-box" style="height:140px"><canvas id="chart-who" aria-label="Répartition par émetteur"></canvas></div>
+        <figcaption>Source : recensement<a class="ref" href="#s25">[25]</a>.</figcaption>
+      </figure>
+    </section>
+  </div>
+
+  <section class="alt" aria-labelledby="t-consensus">
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="t-consensus">Ce sur quoi les textes doctoraux s'accordent</h2>
+        <p>Neuf textes doctoraux ou à fort volet doctoral ont été codés disposition par disposition. Trois règles reviennent dans au moins deux tiers d'entre eux : déclarer l'usage, limiter la place de l'IA dans la rédaction et rappeler la responsabilité du doctorant.</p>
+      </div>
+      <figure class="fig">
+        <div class="fig-head">
+          <div>
+            <p class="fig-title">Dispositions présentes dans les 9 principaux textes doctoraux</p>
+            <p class="fig-sub">Nombre de textes où la disposition est explicite. Les mentions seulement recommandées sont affichées à part.</p>
+          </div>
+        </div>
+        <div class="chart-box tall"><canvas id="chart-dispo" aria-label="Fréquence des dispositions"></canvas></div>
+        <figcaption>Lecture : 6 textes sur 9 imposent une déclaration d'usage. Une absence signifie que la disposition n'a pas été relevée dans le passage consacré à l'IA, pas qu'elle est absente du droit applicable. Source : recensement<a class="ref" href="#s25">[25]</a>.</figcaption>
+      </figure>
+
+      <div class="prose">
+        <h3>Déclarer l'usage, avec un format de plus en plus précis</h3>
+        <p>C'est la règle la plus partagée. Les textes récents passent d'une simple mention à des formats imposés :</p>
+        <ul>
+          <li><strong>PSL</strong> demande une déclaration doctorale d'intégrité scientifique d'une à deux pages, insérée dans le manuscrit. Elle classe les usages en 7 catégories (recherche documentaire, code, analyse de données, représentation de données, traduction, aide à la rédaction, édition) et demande pour chacune « une appréciation critique succincte » des outils<a class="ref" href="#s1">[1]</a>.</li>
+          <li><strong>L'EHESS</strong> demande la nature de l'usage, le nom de l'outil, sa version et, le cas échéant, les prompts utilisés<a class="ref" href="#s2">[2]</a>.</li>
+          <li><strong>L'ED 441 de Paris 1</strong> fait signer un formulaire au dépôt de la thèse, outil par outil et étape par étape<a class="ref" href="#s4">[4]</a>.</li>
+          <li><strong>L'ED de droit de la Sorbonne</strong> recommande une note pour chaque usage, précisant « la réflexion sur les modalités du recours, la date et les apports spécifiques »<a class="ref" href="#s3">[3]</a>.</li>
+        </ul>
+        <p>Le fondement cité est souvent le code de conduite européen pour l'intégrité de la recherche, révisé en 2023. Selon l'Ofis et l'Université Clermont Auvergne, il considère que cacher l'usage de l'IA constitue un manquement à l'intégrité<a class="ref" href="#s18">[18]</a><a class="ref" href="#s14">[14]</a>.</p>
+
+        <h3>L'IA n'est jamais auteur</h3>
+        <p>L'accord est unanime : le doctorant répond de tout ce qu'il signe. Pour Paris 8, les systèmes d'IA « ne disposent d'aucun statut d'auteur ou de co-auteur scientifique »<a class="ref" href="#s13">[13]</a>. Pour l'Ofis, un système d'IA générative « ne peut pas être reconnu comme auteur »<a class="ref" href="#s18">[18]</a>.</p>
+        <blockquote>Une erreur générée par l'IA devient votre erreur dès lors que vous l'utilisez.<cite>Université Paris-Saclay, Faire un doctorat à l'ère des LLM<a class="ref" href="#s6">[6]</a></cite></blockquote>
+
+        <h3>Vérifier et protéger les données</h3>
+        <p>Tous les textes mettent en garde contre les fausses références. Paris-Saclay résume la règle en deux phrases : « Je lis les articles que je cite », « Je comprends le code que j'exécute »<a class="ref" href="#s6">[6]</a>. Clermont Auvergne proscrit la fabrication de données de recherche, figures comprises, mais admet la génération contrôlée de données synthétiques si elle est mentionnée<a class="ref" href="#s14">[14]</a>.</p>
+        <p>Deuxième point de consensus : ne pas confier à une IA publique des données personnelles, des manuscrits non publiés ou des contrats. « Si vous ne pouvez pas envoyer le document à un inconnu sur internet, ne l'envoyez pas à un LLM public »<a class="ref" href="#s6">[6]</a>. L'Institut catholique de Paris rappelle qu'une invention non protégée soumise à une IA peut faire perdre ses droits à son auteur<a class="ref" href="#s10">[10]</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section aria-labelledby="t-redac">
+      <div class="prose">
+        <h2 id="t-redac">La rédaction du manuscrit, principal point de désaccord</h2>
+        <p>Une même pratique, comme reformuler un paragraphe avec un assistant, peut être interdite, soumise à accord ou admise si elle est déclarée, selon le lieu d'inscription. Quatre positions se dégagent.</p>
+      </div>
+      <figure class="fig">
+        <div class="fig-head">
+          <div>
+            <p class="fig-title">Quatre positions sur l'IA dans la rédaction de la thèse</p>
+            <p class="fig-sub">De la plus restrictive à la plus ouverte. Sélectionnez une position.</p>
+          </div>
+        </div>
+        <div class="spectrum" id="spectrum" role="group" aria-label="Positions"></div>
+        <div class="scale" aria-hidden="true"></div>
+        <div class="scale-lbl" aria-hidden="true"><span>Interdiction</span><span>Assistance déclarée</span></div>
+        <div class="sp-panel" id="sp-panel" aria-live="polite"></div>
+      </figure>
+      <div class="prose">
+        <p>Les usages le plus souvent admis sont la correction orthographique et grammaticale, la traduction relue, l'aide à la structuration, la recherche documentaire avec vérification et l'aide au code. Les doctorants interrogés par le collège doctoral normand utilisent surtout ces outils pour reformuler, traduire et corriger, afin d'être « mieux compris et concurrentiel avec la communauté anglophone »<a class="ref" href="#s7">[7]</a>.</p>
+        <p>Le doctorat est présenté comme plus exigeant que la licence ou le master, parce que sa valeur tient à l'originalité de la contribution.</p>
+        <blockquote>Un texte qu'une intelligence artificielle générative peut rédiger seule ne présente aucun apport à la connaissance et n'a donc plus sa place dans une thèse.<cite>École doctorale de droit de la Sorbonne, Paris 1<a class="ref" href="#s3">[3]</a></cite></blockquote>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-encad">
+      <div class="prose">
+        <h2 id="t-encad">Encadrement, contrôle et formation</h2>
+        <h3>La direction de thèse fixe parfois le cadre</h3>
+        <p>À l'EHESS, l'usage se fait « dans le respect des consignes données par le directeur ou la directrice de thèse »<a class="ref" href="#s2">[2]</a>. L'ED 642 VAAME (Pays de la Loire) exige un accord préalable des encadrants<a class="ref" href="#s5">[5]</a>. La faculté de pharmacie de Montpellier demande au directeur de « veiller à l'intégrité scientifique du travail final »<a class="ref" href="#s17">[17]</a>. La plupart des textes ne disent en revanche <span class="neg">rien</span> de l'usage que la direction de thèse fait elle-même de l'IA, par exemple pour annoter un manuscrit.</p>
+        <h3>Sanctions prévues, détection contestée</h3>
+        <p>Les textes doctoraux prévoient un renvoi devant la commission disciplinaire et le référent intégrité (ED 441)<a class="ref" href="#s4">[4]</a>, l'invalidation de la soutenance (ICP)<a class="ref" href="#s10">[10]</a> ou la non-recevabilité d'une thèse d'exercice si l'usage n'a pas été déclaré (pharmacie de Montpellier)<a class="ref" href="#s17">[17]</a>. L'ED de droit de la Sorbonne refuse d'assimiler l'IA au plagiat : la première est un outil, le second relève de la contrefaçon<a class="ref" href="#s3">[3]</a>.</p>
+        <p>Le compte rendu normand relate un cas réel : un rapporteur soupçonne l'usage de ChatGPT, des détecteurs sont employés, la doctorante reconnaît une aide à la reformulation. L'école doctorale demande une page de déclaration en début de thèse, sans signalement au référent intégrité<a class="ref" href="#s7">[7]</a>. La fiabilité des détecteurs reste contestée : l'Université de Bordeaux les déconseille<a class="ref" href="#s26">[26]</a> et des enseignants de Rennes 2 rapportent des faux positifs<a class="ref" href="#s27">[27]</a>.</p>
+        <h3>Des formations dédiées apparaissent</h3>
+        <p>Paris-Saclay a publié un support « Faire un doctorat à l'ère des LLM »<a class="ref" href="#s6">[6]</a>. L'ED 262 de Paris Cité propose un cours de 10 heures sur l'utilisation responsable de l'IA dans le travail de thèse<a class="ref" href="#s8">[8]</a>. Le collège doctoral UBFC a consacré une conférence au sujet lors de sa journée d'accueil<a class="ref" href="#s9">[9]</a>. PSL rattache sa déclaration à la formation obligatoire à l'éthique et à l'intégrité scientifique<a class="ref" href="#s1">[1]</a>.</p>
+        <p>Les textes de 2025 et 2026 ajoutent aussi la sobriété environnementale (Paris-Saclay, Paris 8, Clermont Auvergne, ED de droit de la Sorbonne) et la préférence pour des outils institutionnels ou installés localement.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="t-mx">
+      <div class="prose">
+        <h2 id="t-mx">Comparer les textes disposition par disposition</h2>
+        <p>La matrice ci-dessous reprend le codage des neuf textes. Cliquez sur une colonne pour voir quels textes contiennent la disposition.</p>
+      </div>
+      <figure class="fig">
+        <div class="mx-scroll">
+          <table class="mx" id="mx">
+            <caption class="fig-title" style="text-align:left;caption-side:top;margin-bottom:16px">Matrice des dispositions dans 9 textes doctoraux</caption>
+            <thead></thead><tbody></tbody><tfoot></tfoot>
+          </table>
+        </div>
+        <p class="mx-status" id="mx-status" aria-live="polite"></p>
+        <figcaption><span class="mx"><span class="y" style="display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--accent);color:#fff;font-size:11px">✓</span></span> disposition présente · <span style="display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent-text);font-size:11px">~</span> recommandée ou évoquée sans obligation · vide : non relevée dans le passage consacré à l'IA. Source : recensement<a class="ref" href="#s25">[25]</a>.</figcaption>
+      </figure>
+    </section>
+  </div>
+
+  <section class="alt" aria-labelledby="t-blind">
+    <div class="wrap">
+      <div class="prose"><h2 id="t-blind">Angles morts et questions ouvertes</h2></div>
+      <div class="cards">
+        <div class="card"><h3>L'IA dans l'évaluation de la thèse</h3><p>Les textes doctoraux ne disent presque rien de l'usage de l'IA par les rapporteurs et le jury. Seule Paris-Saclay exclut son usage pour évaluer un article<a class="ref" href="#s6">[6]</a>.</p></div>
+        <div class="card"><h3>Pas de règle commune</h3><p>La règle varie selon l'établissement d'inscription, ce qui pose question pour les cotutelles et les écoles doctorales multi-établissements.</p></div>
+        <div class="card"><h3>Traduction et égalité</h3><p>Les usages de traduction et de correction sont massifs et servent l'égalité avec les anglophones<a class="ref" href="#s7">[7]</a>. Peu de textes les définissent précisément.</p></div>
+        <div class="card"><h3>La preuve en cas de soupçon</h3><p>Aucun texte ne prévoit de procédure contradictoire ni de standard de preuve, alors que les détecteurs sont contestés.</p></div>
+        <div class="card"><h3>Les disciplines</h3><p>Bordeaux Montaigne est le seul texte pensé explicitement pour les arts, lettres, langues et sciences humaines<a class="ref" href="#s11">[11]</a>. Les autres sont transversaux.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section aria-labelledby="t-meth">
+      <div class="prose">
+        <h2 id="t-meth">Méthode et limites</h2>
+        <p><strong>Corpus.</strong> 143 documents publiés depuis janvier 2023 par des universités, d'autres établissements d'enseignement supérieur et des instances nationales. La synthèse s'appuie sur les 29 documents marqués « oui » ou « partiel » pour le doctorat. 119 documents ont été téléchargés, dont 106 lus et contrôlés (titre, date, passage sur l'IA).</p>
+        <p><strong>Matrice.</strong> Elle code ce qui figure dans le passage consacré à l'IA de chaque texte. Une case vide ne signifie pas que la disposition est absente du droit applicable : la charte générale ou le règlement des études peut la prévoir.</p>
+        <p><strong>Dates.</strong> Celles d'adoption quand le texte les donne, sinon celles de mise en ligne.</p>
+        <p><strong>Couverture.</strong> L'absence d'un établissement ne prouve pas l'absence de texte. 21 documents n'ont pas pu être téléchargés et certaines écoles doctorales publient leurs règles sur des intranets non accessibles.</p>
+      </div>
+    </section>
+
+    <section class="sources" aria-labelledby="t-src">
+      <h2 id="t-src">Sources</h2>
+      <div class="prose" id="sources"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="end">
+  <div class="wrap">
+    <p style="margin:0">Recensement, copies des documents et synthèse détaillée : <a href="https://github.com/tarikhennen/doctorIA-article">github.com/tarikhennen/doctorIA-article</a>. État au 11 novembre 2026.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script>
+(function () {
+  /* ---------- Sources ---------- */
+  var SOURCES = [
+    { g: "Textes propres au doctorat" },
+    [1, "PSL, Charte du doctorat, juin 2026, section 2.7", "https://static.psl.eu/sites/default/files/2026-07/ndeg_20-2026.pdf"],
+    [2, "EHESS, Charte du doctorat de l'ED 286, section 2.1.2, 2025", "https://www.ehess.fr/upload/docs/application/pdf/2026-04/charte_du_doctorat_ed286.pdf"],
+    [3, "Université Paris 1 Panthéon-Sorbonne, École doctorale de droit de la Sorbonne (ED 565), Charte du doctorat et recommandation IA, juillet 2024", "https://ed-droit.pantheonsorbonne.fr/sites/default/files/inline-files/EDDS_Charte%20du%20doctorat%20%26%20Recommandation%20IA_6.pdf"],
+    [4, "Université Paris 1 Panthéon-Sorbonne, ED 441 histoire de l'art, Déclaration relative à l'utilisation d'outils d'IA, septembre 2025", "https://ed-histoire-de-l-art.pantheonsorbonne.fr/sites/default/files/2025-09/declaration_ia_ed441.docx"],
+    [5, "ED 642 VAAME (Pays de la Loire), règlement intérieur du 5 décembre 2025", "https://ed-vaame.doctorat-paysdelaloire.fr/medias/fichier/ri-conseil-maj-du-5-decembre-2025_1770642789567?INLINE=FALSE"],
+    [6, "Université Paris-Saclay, Faire un doctorat à l'ère des LLM : usage responsable de l'IA générative pour la recherche scientifique, 2026", "https://www.universite-paris-saclay.fr/sites/default/files/2026-09/presentation_usage_de_lia_doctorat_0.pdf"],
+    [7, "Normandie Université, compte rendu du collège des écoles doctorales du 19 mai 2025", "https://www.normandie-univ.fr/wp-content/uploads/sites/72/2025/06/CR-CED-du-19-mai-2025.pdf"],
+    [8, "Université Paris Cité, ED 262, programme de formation doctorale 2025-2026", "https://ed262.u-paris.fr/wp-content/uploads/sites/8/2025/10/ED262_FD_2025-26.pdf"],
+    [9, "Collège doctoral UBFC, Artificial intelligence in doctoral research, 2025", "https://collegedoctoral.ubfc.fr/wp-content/uploads/sites/41/2025/12/Conference-O.-Narsis_compressed.pdf"],
+    [10, "Institut catholique de Paris, Guide d'accompagnement à la formation doctorale 2025-2026", "https://www.icp.fr/medias/fichier/guide-ced-_1777470525636-pdf"],
+    { g: "Textes d'établissement avec un volet recherche ou doctorat" },
+    [11, "Université Bordeaux Montaigne, Engagement collectif sur l'usage de l'IA dans la recherche, 2026", "https://www.u-bordeaux-montaigne.fr/fr/universite/nos-engagements/usage-de-l-intelligence-artificielle.html"],
+    [12, "Sorbonne Université, Faculté de santé, Recommandations d'utilisation de l'IA générative dans le cadre de la recherche, février 2026", "https://sante.sorbonne-universite.fr/sites/default/files/media/2026-02/Recommandations%20d%27utilisation%20de%20l%27IA%20ge%CC%81ne%CC%81rative%20dans%20le%20cadre%20de%20la%20recherche2.pdf"],
+    [13, "Université Paris 8, Guide des usages de l'IA dans les activités de recherche et de production scientifique, 2026", "https://www.univ-paris8.fr/IMG/pdf/07_guide_ia_recherche.pdf"],
+    [14, "Université Clermont Auvergne, Charte du bon usage de l'IA générative, juin 2025", "https://www.uca.fr/medias/fichier/delib-ca-20250627-04-charte-ia_1751379185214-pdf"],
+    [15, "Université d'Orléans, Charte sur l'utilisation de l'IA, 2024", "https://www.univ-orleans.fr/upload/public/2024-06/dircom_2024_charte_IA_UO_R.pdf"],
+    [16, "Université de Toulon, Charte des publications scientifiques", "https://www.univ-tln.fr/wp-content/uploads/charte-signature-publication-utln.pdf"],
+    [17, "Université de Montpellier, Faculté de pharmacie, Consignes IA, 2025", "https://pharmacie.edu.umontpellier.fr/files/2026/04/VDEFConsignes-IA_Pharma_2025.pdf"],
+    { g: "Cadres nationaux" },
+    [18, "Ofis, Systèmes d'intelligence artificielle générative : quelques points de vigilance, février 2024 (copie hébergée par Lyon 2)", "https://moodle-ouvert.univ-lyon2.fr/mod/resource/view.php?id=16303"],
+    [19, "MESR et projets DemoES, IA générative et ESR : propositions de charte et guides, version du 27 septembre 2025", "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-10/charte-d-usages-et-bonnes-pratiques-de-l-ia-des-projets-demoes--38023.pdf"],
+    { g: "Autres textes cités" },
+    [20, "Université de Rouen Normandie, Charte d'usage de l'IA générative, 2026", "https://www.univ-rouen.fr/actualites/lurn-se-dote-dune-charte-dusage-de-lia-generative/"],
+    [21, "Université Paris 1 Panthéon-Sorbonne, L'IA et moi à l'université, septembre 2024", "https://www.pantheonsorbonne.fr/formation/lintelligence-artificielle-luniversite/lia-et-moi-luniversite"],
+    [22, "Université Lumière Lyon 2, IA génératives : quels repères pour l'enseignement ? (V3), juin 2024", "https://moodle-ouvert.univ-lyon2.fr/pluginfile.php/282662/mod_resource/content/11/Repe%CC%80res-IA_ULL2_2024-06_V3.pdf"],
+    [23, "Université de Perpignan Via Domitia, Charte sur un usage responsable de l'IA générative, mars 2026", "https://www.univ-perp.fr/medias/fichier/doc-9-charte-ia_1773757956777-pdf?ID_FICHE=1057443&INLINE=FALSE"],
+    [24, "Université de Picardie Jules Verne, Charte de bonnes pratiques pour l'usage des IA génératives, mars 2026", "https://www.u-picardie.fr/sites/default/files/media/2026-04/charte-ia.pdf"],
+    [25, "Recensement des chartes, recommandations et guides IA des universités françaises (143 documents), état au 11 novembre 2026", "https://github.com/tarikhennen/doctorIA-article"],
+    [26, "Université de Bordeaux, Stratégies adaptées à l'ère de l'IA, mise à jour juillet 2026", "https://enseigner.u-bordeaux.fr/application/files/9217/8461/9276/Strategies_adaptees_a_lere_de_lIA-MAJ-juillet2026.pdf"],
+    [27, "Université Rennes 2, délibérations CFVU du 12 septembre 2025 (procès-verbal du 6 juin 2025)", "https://www.univ-rennes2.fr/system/files/UHB/DELIBERATIONS/CFVU/D%C3%A9lib%C3%A9rations%20CFVU_2025.09.12.pdf"]
+  ];
+  var src = document.getElementById("sources"), html = "", open = false;
+  SOURCES.forEach(function (s) {
+    if (s.g) { if (open) html += "</ol>"; html += "<h3>" + s.g + "</h3><ol start='" + "__START__" + "'>"; open = true; return; }
+    html = html.replace("__START__", s[0]);
+    html += "<li id='s" + s[0] + "'>" + s[1] + ". <a href='" + s[2] + "' target='_blank' rel='noopener'>Consulter</a></li>";
+  });
+  src.innerHTML = html + "</ol>";
+
+  /* ---------- Tokens ---------- */
+  function tok(n) { return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); }
+
+  /* ---------- Waffle ---------- */
+  var CATS = [
+    { k: "oui", n: 11, label: "Propres au doctorat", sw: "--accent" },
+    { k: "partiel", n: 18, label: "Couvrent le doctorat en partie", sw: "--accent-soft" },
+    { k: "conf", n: 14, label: "Volet doctoral à confirmer", sw: "--neutral-mark" },
+    { k: "non", n: 82, label: "Sans volet doctoral", sw: "--neutral-mark-2" }
+  ];
+  var waffle = document.getElementById("waffle"), wl = document.getElementById("waffle-legend");
+  CATS.forEach(function (c) {
+    for (var i = 0; i < c.n; i++) { var el = document.createElement("i"); el.dataset.k = c.k; el.title = c.label; waffle.appendChild(el); }
+    var b = document.createElement("button");
+    b.type = "button"; b.setAttribute("aria-pressed", "false"); b.dataset.k = c.k;
+    b.innerHTML = "<span class='sw' style='background:var(" + c.sw + ")'></span>" + c.label + " <b>" + c.n + "</b>";
+    wl.appendChild(b);
+  });
+  wl.addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    var on = b.getAttribute("aria-pressed") !== "true";
+    wl.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+    waffle.classList.toggle("focus", on);
+    waffle.querySelectorAll("i").forEach(function (i) { i.classList.toggle("on", on && i.dataset.k === b.dataset.k); });
+    if (on) b.setAttribute("aria-pressed", "true");
+  });
+
+  /* ---------- Spectrum ---------- */
+  var POS = [
+    { name: "Interdiction de toute rédaction par IA", who: "Institut catholique de Paris (privé) · Université Bordeaux Montaigne (recherche, du master au doctorat)",
+      q: "L'écrit de thèse ne sera pas produit par une IA, ni en totalité, ni en partie.", src: "Institut catholique de Paris. Tout usage repéré « invalide la soutenance ».", r: 10,
+      q2: "Aucune phrase, aucune image, aucun son : rien d'une thèse ne doit avoir été écrit par une IA (Bordeaux Montaigne).", r2: 11 },
+    { name: "Seuil quantitatif", who: "ED 441 histoire de l'art, Université Paris 1",
+      q: "Une part importante de texte généré rend la thèse non conforme.", src: "Formulaire de déclaration signé au dépôt de la thèse.", r: 4 },
+    { name: "Accord préalable de l'encadrement", who: "ED 642 VAAME (Pays de la Loire) · EHESS",
+      q: "Toute utilisation de l'IA générative par le doctorant doit faire l'objet d'un accord préalable.", src: "Règlement intérieur de l'ED VAAME. À l'EHESS, l'usage suit les consignes de la direction de thèse.", r: 5 },
+    { name: "Assistance permise, substitution exclue", who: "Université Paris-Saclay · PSL · ED de droit de la Sorbonne",
+      q: "N'utilisez jamais dans un manuscrit une phrase que vous ne pourriez pas défendre devant votre jury de thèse.", src: "Paris-Saclay : reformuler, corriger, structurer, traduire en relisant, oui. Générer un manuscrit complet, non.", r: 6 }
+  ];
+  var sp = document.getElementById("spectrum"), panel = document.getElementById("sp-panel");
+  POS.forEach(function (p, i) {
+    var b = document.createElement("button");
+    b.type = "button"; b.dataset.i = i; b.setAttribute("aria-pressed", i === 0 ? "true" : "false");
+    b.innerHTML = "<span class='sp-step'>Position " + (i + 1) + " sur 4</span><span class='sp-name'>" + p.name + "</span>";
+    sp.appendChild(b);
+  });
+  function showPos(i) {
+    var p = POS[i];
+    sp.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(+b.dataset.i === i)); });
+    panel.innerHTML = "<div class='who'>" + p.who + "</div><q>" + p.q + "</q><span class='src'>" + p.src +
+      " <a class='ref' href='#s" + p.r + "'>[" + p.r + "]</a></span>" +
+      (p.q2 ? "<span class='src'>" + p.q2 + " <a class='ref' href='#s" + p.r2 + "'>[" + p.r2 + "]</a></span>" : "");
+  }
+  sp.addEventListener("click", function (e) { var b = e.target.closest("button"); if (b) showPos(+b.dataset.i); });
+  showPos(0);
+
+  /* ---------- Matrix ---------- */
+  var COLS = ["Déclaration", "Format imposé", "Accord ou consignes de la direction", "Limite à la rédaction", "Responsabilité, IA non auteur", "Vérification", "Données et confidentialité", "Sanction prévue", "Sobriété", "Formation"];
+  var ROWS = [
+    ["PSL", "Charte du doctorat 2026", 1, "yy~·yy···y"],
+    ["EHESS", "Charte du doctorat ED 286", 2, "yyyyyyy··y"],
+    ["Paris 1, ED 565", "Droit", 3, "~~·yy~·~y·"],
+    ["Paris 1, ED 441", "Histoire de l'art", 4, "yy·y···y··"],
+    ["ED 642 VAAME", "Pays de la Loire", 5, "y·y·······"],
+    ["Paris-Saclay", "Support doctorat", 6, "y··yyyy·yy"],
+    ["Bordeaux Montaigne", "Engagement recherche", 11, "~··yy·y·~·"],
+    ["Sorbonne Université", "Faculté de santé", 12, "y····yy·y·"],
+    ["Institut catholique de Paris", "Établissement privé", 10, "···yyyyy··"]
+  ];
+  var mx = document.getElementById("mx"), st = document.getElementById("mx-status");
+  var th = "<tr><th scope='col' style='text-align:left'>Texte</th>" + COLS.map(function (c, j) {
+    return "<th scope='col'><button type='button' data-j='" + j + "' aria-pressed='false'>" + c + "</button></th>"; }).join("") + "</tr>";
+  mx.tHead.innerHTML = th;
+  var tb = "", tot = COLS.map(function () { return 0; });
+  ROWS.forEach(function (r) {
+    tb += "<tr><th scope='row'>" + r[0] + " <a class='ref' href='#s" + r[2] + "'>[" + r[2] + "]</a><small>" + r[1] + "</small></th>";
+    r[3].split("").forEach(function (v, j) {
+      if (v === "y") tot[j]++;
+      tb += "<td data-v='" + v + "'>" + (v === "y" ? "<span class='y' aria-label='présente'>✓</span>" : v === "~" ? "<span class='p' aria-label='recommandée'>~</span>" : "<span class='visually-empty' aria-label='non relevée'></span>") + "</td>";
+    });
+    tb += "</tr>";
+  });
+  mx.tBodies[0].innerHTML = tb;
+  mx.tFoot.innerHTML = "<tr><th scope='row'>Total ✓ sur 9</th>" + tot.map(function (t) { return "<td>" + t + "</td>"; }).join("") + "</tr>";
+  mx.tHead.addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    var j = +b.dataset.j, on = b.getAttribute("aria-pressed") !== "true";
+    mx.tHead.querySelectorAll("button").forEach(function (x) { x.setAttribute("aria-pressed", "false"); });
+    mx.classList.toggle("colsel", on);
+    var names = [], rec = 0;
+    mx.querySelectorAll("tbody tr").forEach(function (tr, i) {
+      var v = ROWS[i][3][j];
+      tr.classList.toggle("dim", on && v !== "y" && v !== "~");
+      if (v === "y") names.push(ROWS[i][0]); if (v === "~") rec++;
+    });
+    mx.querySelectorAll("td, thead th, tfoot td").forEach(function (c) {
+      var idx = c.cellIndex - 1; c.classList.toggle("dim", on && idx !== j && idx >= 0);
+    });
+    if (on) { b.setAttribute("aria-pressed", "true");
+      st.textContent = COLS[j] + " : présente dans " + names.length + " texte" + (names.length > 1 ? "s" : "") + (names.length ? " (" + names.join(", ") + ")" : "") + (rec ? ", recommandée dans " + rec + " autre" + (rec > 1 ? "s" : "") : "") + ".";
+    } else st.textContent = "";
+  });
+
+  /* ---------- Charts ---------- */
+  if (!window.Chart) return;
+  var charts = {};
+  var YEARS = ["2023", "2024", "2025", "2026"];
+  var SERIES = {
+    all: { label: "Documents universitaires", data: [2, 11, 54, 44] },
+    cadre: { label: "Premiers cadres d'établissement adoptés", data: [0, 4, 17, 8] },
+    doc: { label: "Textes propres au doctorat", data: [0, 1, 7, 3] }
+  };
+  var current = "all";
+  function base() {
+    Chart.defaults.font.family = tok("--font-body");
+    Chart.defaults.color = tok("--fg-2");
+    Chart.defaults.borderColor = tok("--line");
+  }
+  function tooltip() {
+    return { backgroundColor: tok("--ink-deep"), titleColor: "#f0ede6", bodyColor: "#f0ede6", padding: 12, cornerRadius: 4, displayColors: false };
+  }
+  function build() {
+    base();
+    Object.keys(charts).forEach(function (k) { charts[k].destroy(); });
+    var s = SERIES[current];
+    charts.years = new Chart(document.getElementById("chart-years"), {
+      type: "bar",
+      data: { labels: YEARS, datasets: [{ label: s.label, data: s.data, backgroundColor: current === "all" ? tok("--neutral-mark") : tok("--accent"), hoverBackgroundColor: tok("--accent-strong"), borderRadius: 3, maxBarThickness: 96 }] },
+      options: { responsive: true, maintainAspectRatio: false, animation: { duration: 400 },
+        plugins: { legend: { display: false }, tooltip: Object.assign(tooltip(), { callbacks: { label: function (c) { return c.parsed.y + " " + (current === "all" ? "documents" : current === "cadre" ? "cadres adoptés" : "textes doctoraux"); } } }) },
+        scales: { x: { grid: { display: false } }, y: { beginAtZero: true, suggestedMax: current === "all" ? 60 : 20, ticks: { precision: 0 }, grid: { color: tok("--line") } } } }
+    });
+    charts.who = new Chart(document.getElementById("chart-who"), {
+      type: "bar",
+      data: { labels: [""], datasets: [
+        { label: "Niveau central", data: [70], backgroundColor: tok("--ink-deep") === "" ? "#0d1a16" : tok("--neutral-mark") },
+        { label: "Composante ou service", data: [43], backgroundColor: tok("--neutral-mark-2") },
+        { label: "École ou collège doctoral", data: [12], backgroundColor: tok("--accent") }
+      ] },
+      options: { indexAxis: "y", responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { position: "bottom", labels: { boxWidth: 12, boxHeight: 12, padding: 16 } }, tooltip: Object.assign(tooltip(), { callbacks: { label: function (c) { return c.dataset.label + " : " + c.parsed.x + " documents (" + Math.round(c.parsed.x / 1.25) + " %)"; } } }) },
+        scales: { x: { stacked: true, max: 125, ticks: { stepSize: 25 }, grid: { color: tok("--line") } }, y: { stacked: true, grid: { display: false } } } }
+    });
+    var D = [["Déclaration", 6, 2], ["Limite à la rédaction", 6, 0], ["Responsabilité, IA non auteur", 6, 0], ["Vérification", 5, 1], ["Données et confidentialité", 5, 0], ["Format de déclaration imposé", 3, 1], ["Sobriété", 3, 1], ["Formation", 3, 0], ["Accord ou consignes de la direction", 2, 1], ["Sanction prévue", 2, 1]];
+    charts.dispo = new Chart(document.getElementById("chart-dispo"), {
+      type: "bar",
+      data: { labels: D.map(function (d) { return d[0]; }), datasets: [
+        { label: "Présente", data: D.map(function (d) { return d[1]; }), backgroundColor: D.map(function (d) { return d[1] >= 6 ? tok("--accent") : tok("--neutral-mark"); }), borderRadius: 2 },
+        { label: "Recommandée ou évoquée", data: D.map(function (d) { return d[2]; }), backgroundColor: D.map(function (d) { return d[1] >= 6 ? tok("--accent-soft") : tok("--neutral-mark-2"); }), borderRadius: 2 }
+      ] },
+      options: { indexAxis: "y", responsive: true, maintainAspectRatio: false,
+        plugins: { legend: { position: "bottom", labels: { boxWidth: 12, boxHeight: 12, padding: 16 } }, tooltip: Object.assign(tooltip(), { callbacks: { label: function (c) { return c.dataset.label + " : " + c.parsed.x + " texte" + (c.parsed.x > 1 ? "s" : "") + " sur 9"; } } }) },
+        scales: { x: { stacked: true, max: 9, ticks: { stepSize: 1 }, grid: { color: tok("--line") } }, y: { stacked: true, grid: { display: false }, ticks: { autoSkip: false } } } }
+    });
+  }
+  document.querySelectorAll(".seg button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      current = b.dataset.series;
+      document.querySelectorAll(".seg button").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); });
+      build();
+    });
+  });
+  build();
+  if (window.matchMedia) {
+    var mq = window.matchMedia("(prefers-color-scheme: dark)");
+    (mq.addEventListener ? mq.addEventListener.bind(mq, "change") : mq.addListener.bind(mq))(build);
+  }
+  new MutationObserver(build).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+})();
+</script>
+</body>
+</html>
