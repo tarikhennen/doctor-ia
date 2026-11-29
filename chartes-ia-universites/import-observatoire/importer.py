@@ -146,6 +146,10 @@ def main():
         q = urllib.parse.urlencode({k: v for k, v in {"institution_name": c["institution_name"], "titre": c["titre"], "pays": "FR", "url": c["url"]}.items() if v})
         try:
             dup = requete("GET", "/api/admin/policies/check-duplicate?" + q, jeton)
+            # L'API signale aussi l'établissement déjà présent (kind "establishment") :
+            # seul un document existant (autre kind) ou un titre identique est un vrai doublon.
+            dup = [d for d in dup if d.get("kind") != "establishment"
+                   or (d.get("titre") or "").strip().lower() == c["titre"].strip().lower()]
             if dup:
                 w.writerow([f["id_recensement"], "doublon", "", json.dumps(dup, ensure_ascii=False)[:300]]); journal.flush(); continue
             if f["fichier"]:
