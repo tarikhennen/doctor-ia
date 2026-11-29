@@ -1,0 +1,2069 @@
+{
+ "a_creer": [
+  {
+   "id_recensement": "U002",
+   "champs": {
+    "institution_name": "Sorbonne Université",
+    "pays": "FR",
+    "titre": "Recommandations d'utilisation de l'IA générative dans le cadre de la recherche",
+    "url": "https://sante.sorbonne-universite.fr/sites/default/files/media/2026-02/Recommandations%20d%27utilisation%20de%20l%27IA%20ge%CC%81ne%CC%81rative%20dans%20le%20cadre%20de%20la%20recherche2.pdf",
+    "doc_type": "lignes_directrices",
+    "date_publication_officielle": "2026-02-01",
+    "scope": "departement",
+    "departement_raw": "Faculté de santé, commission de déontologie et d'intégrité scientifique",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Usage raisonné de l'IAG en recherche : risques, impact environnemental, bonnes pratiques.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U002"
+   },
+   "fichier": "documents/U002_sorbonne-universite.pdf",
+   "doctorat": "partiel"
+  },
+  {
+   "id_recensement": "U003",
+   "champs": {
+    "institution_name": "Sorbonne Université",
+    "pays": "FR",
+    "titre": "Intelligence artificielle (page de politique d'établissement)",
+    "url": "https://www.sorbonne-universite.fr/universite/politique-detablissement/intelligence-artificielle",
+    "doc_type": "cadre",
+    "date_publication_officielle": null,
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Principes éthiques et création d'un comité de gouvernance de l'IA.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U003"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U004",
+   "champs": {
+    "institution_name": "Université Paris 1 Panthéon-Sorbonne",
+    "pays": "FR",
+    "titre": "Charte IAg (délibération du CA du 22/10/2026)",
+    "url": "https://www.pantheonsorbonne.fr/sites/default/files/inline-files/D%C3%A9lib%C3%A9ration%20CA_2026-10-22_07%20-%20Charte%20IAg_0.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-10-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Charte d'établissement adoptée après avis du CAC (22/09/2026) et du CSA (20/10/2026).",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U004"
+   },
+   "fichier": "documents/U004_universite-paris-1-pantheon-sorbonne.pdf",
+   "doctorat": "à confirmer"
+  },
+  {
+   "id_recensement": "U005",
+   "champs": {
+    "institution_name": "Université Paris 1 Panthéon-Sorbonne",
+    "pays": "FR",
+    "titre": "L'IA et moi à l'université",
+    "url": "https://www.pantheonsorbonne.fr/formation/lintelligence-artificielle-luniversite/lia-et-moi-luniversite",
+    "doc_type": "lignes_directrices",
+    "date_publication_officielle": "2024-09-01",
+    "scope": "departement",
+    "departement_raw": "Groupe de travail IA et pédagogie",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Lignes de conduite pour les étudiants et principes de l'université.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U005"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U006",
+   "champs": {
+    "institution_name": "Université Paris 1 Panthéon-Sorbonne",
+    "pays": "FR",
+    "titre": "FAQ : l'IA et moi à l'université Paris 1 Panthéon-Sorbonne",
+    "url": "https://d8-irjs.univ-paris1.fr/sites/default/files/inline-files/202403_FAQ_IA.pdf",
+    "doc_type": "autre",
+    "date_publication_officielle": "2024-03-01",
+    "scope": "departement",
+    "departement_raw": "IRJS",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Fiabilité des agents conversationnels et usages autorisés selon les étapes du travail.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U006"
+   },
+   "fichier": "documents/U006_universite-paris-1-pantheon-sorbonne.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U008",
+   "champs": {
+    "institution_name": "Université Paris 1 Panthéon-Sorbonne",
+    "pays": "FR",
+    "titre": "Charte du doctorat et recommandation IA",
+    "url": "https://ed-droit.pantheonsorbonne.fr/sites/default/files/inline-files/EDDS_Charte%20du%20doctorat%20%26%20Recommandation%20IA_6.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2024-07-01",
+    "scope": "departement",
+    "departement_raw": "École doctorale de droit de la Sorbonne (ED 565)",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Section « Pour un bon usage de l'IA » : l'IA est un outil non condamnable en soi, recommandation à signer par le doctorant ; charte adoptée le 4 juillet 2024.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U008"
+   },
+   "fichier": "documents/U008_universite-paris-1-pantheon-sorbonne.pdf",
+   "doctorat": "oui"
+  },
+  {
+   "id_recensement": "U009",
+   "champs": {
+    "institution_name": "Université Paris 1 Panthéon-Sorbonne",
+    "pays": "FR",
+    "titre": "Déclaration relative à l'utilisation d'outils d'IA",
+    "url": "https://ed-histoire-de-l-art.pantheonsorbonne.fr/sites/default/files/2025-09/declaration_ia_ed441.docx",
+    "doc_type": "autre",
+    "date_publication_officielle": "2025-09-01",
+    "scope": "departement",
+    "departement_raw": "École doctorale d'histoire de l'art (ED 441)",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Déclaration sur l'honneur des outils et étapes ; une part importante de texte généré rend la thèse non conforme.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U009"
+   },
+   "fichier": "",
+   "doctorat": "oui"
+  },
+  {
+   "id_recensement": "U014",
+   "champs": {
+    "institution_name": "Université Paris-Panthéon-Assas",
+    "pays": "FR",
+    "titre": "Guide de l'étudiant 2026-2027 (passage sur l'IA)",
+    "url": "https://www.assas-universite.fr/sites/default/files/ge-26-27-web.pdf",
+    "doc_type": "note",
+    "date_publication_officielle": "2026",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Appel à un usage responsable de l'IAG ; pas de charte dédiée trouvée.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U014"
+   },
+   "fichier": "documents/U014_universite-paris-pantheon-assas.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U016",
+   "champs": {
+    "institution_name": "Université Paris 8",
+    "pays": "FR",
+    "titre": "Charte cadre des usages de l'IA à l'université Paris 8",
+    "url": "https://www.univ-paris8.fr/IMG/pdf/02_chartes_cadre_ia_up8.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-06-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Charte cadre adossée à l'AI Act : transparence, intégrité, données, propriété intellectuelle.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U016"
+   },
+   "fichier": "documents/U016_universite-paris-8.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U017",
+   "champs": {
+    "institution_name": "Université Paris 8",
+    "pays": "FR",
+    "titre": "Charte IA : formation",
+    "url": "https://www.univ-paris8.fr/IMG/pdf/03_charte_operationnelle_ia_formations.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-07-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Déclinaison de la charte cadre pour la formation.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U017"
+   },
+   "fichier": "documents/U017_universite-paris-8.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U018",
+   "champs": {
+    "institution_name": "Université Paris 8",
+    "pays": "FR",
+    "titre": "Charte IA : recherche",
+    "url": "https://www.univ-paris8.fr/IMG/pdf/04_charte_operationnelle_ia_recherche.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-07-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Déclinaison de la charte cadre pour la recherche.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U018"
+   },
+   "fichier": "documents/U018_universite-paris-8.pdf",
+   "doctorat": "partiel"
+  },
+  {
+   "id_recensement": "U019",
+   "champs": {
+    "institution_name": "Université Paris 8",
+    "pays": "FR",
+    "titre": "Charte IA : services et administration",
+    "url": "https://www.univ-paris8.fr/IMG/pdf/05_charte_operationnelle_ia_services.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-07-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Déclinaison pour les services administratifs.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U019"
+   },
+   "fichier": "documents/U019_universite-paris-8.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U020",
+   "champs": {
+    "institution_name": "Université Paris 8",
+    "pays": "FR",
+    "titre": "Guide des usages de l'IA en formation et dans les pratiques pédagogiques",
+    "url": "https://www.univ-paris8.fr/IMG/pdf/06_guide_ia_formation.pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2026-06-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Une autorisation d'usage ne transfère pas la responsabilité intellectuelle de l'auteur.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U020"
+   },
+   "fichier": "documents/U020_universite-paris-8.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U021",
+   "champs": {
+    "institution_name": "Université Paris 8",
+    "pays": "FR",
+    "titre": "Guide des usages de l'IA dans les activités de recherche et de production scientifique",
+    "url": "https://www.univ-paris8.fr/IMG/pdf/07_guide_ia_recherche.pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2026-06-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Recherche et production scientifique ; titre déduit du nom de fichier.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U021"
+   },
+   "fichier": "documents/U021_universite-paris-8.pdf",
+   "doctorat": "partiel"
+  },
+  {
+   "id_recensement": "U022",
+   "champs": {
+    "institution_name": "Université Paris 8",
+    "pays": "FR",
+    "titre": "Guide des usages de l'IA dans les services support et les activités administratives",
+    "url": "https://www.univ-paris8.fr/IMG/pdf/08_guide_ia_services.pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2026-06-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Usages dans les services support.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U022"
+   },
+   "fichier": "documents/U022_universite-paris-8.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U023",
+   "champs": {
+    "institution_name": "Université Paris 8",
+    "pays": "FR",
+    "titre": "Comprendre les enjeux cognitifs de l'IA générative dans l'enseignement supérieur",
+    "url": "https://www.univ-paris8.fr/IMG/pdf/10_guide_enjeux_cognitifs.pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2026-06-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Culture critique de l'IA ; titre déduit du nom de fichier.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U023"
+   },
+   "fichier": "documents/U023_universite-paris-8.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U024",
+   "champs": {
+    "institution_name": "Université Paris-Est Créteil",
+    "pays": "FR",
+    "titre": "Charte de l'Université Paris-Est Créteil sur le bon usage de l'intelligence artificielle",
+    "url": "https://www.u-pec.fr/medias/fichier/del-ca-approbation-de-la-charte-relative-a-l-usage-de-l-intelligence-artificielle-au-sein-de-l-universite_1774866747115-pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-03-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Huit principes, outils validés conformes au RGPD et à l'AI Act.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U024"
+   },
+   "fichier": "documents/U024_universite-paris-est-creteil.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U025",
+   "champs": {
+    "institution_name": "Université Paris-Est Créteil",
+    "pays": "FR",
+    "titre": "Déployer l'intelligence artificielle (IA) dans son enseignement ou sa formation",
+    "url": "https://pedagogie.u-pec.fr/wp-content/uploads/2026/06/Deployer-lIA-dans-son-enseignement-ou-sa-formation-b.pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2026-06-01",
+    "scope": "departement",
+    "departement_raw": "Service pédagogie",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Autoformation : compréhension critique, intégrité académique, maîtrise technique.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U025"
+   },
+   "fichier": "documents/U025_universite-paris-est-creteil.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U026",
+   "champs": {
+    "institution_name": "Université Paris-Est Créteil",
+    "pays": "FR",
+    "titre": "Le guide pratique de l'IA à l'Inspé de l'académie de Créteil",
+    "url": "https://pedagogie.u-pec.fr/le-guide-pratique-de-lia-a-linspe-de-lacademie-de-creteil/",
+    "doc_type": "guide",
+    "date_publication_officielle": null,
+    "scope": "departement",
+    "departement_raw": "Inspé de l'académie de Créteil",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Guide de composante ; contenu et date non consultés.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U026"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U028",
+   "champs": {
+    "institution_name": "Université Paris-Saclay",
+    "pays": "FR",
+    "titre": "Charte d'usage de l'IA générative à l'Université Paris-Saclay",
+    "url": "https://www.dataia.eu/sites/default/files/Charte%20d'usage%20de%20l'IA%20ge%CC%81ne%CC%81rative%20UP%20Saclay%20-%202025.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-10-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Sans consigne l'usage n'est pas autorisé ; apport substantiel à citer ; expérimentation d'un an.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U028"
+   },
+   "fichier": "documents/U028_universite-paris-saclay.pdf",
+   "doctorat": "partiel"
+  },
+  {
+   "id_recensement": "U029",
+   "champs": {
+    "institution_name": "Université Paris-Saclay",
+    "pays": "FR",
+    "titre": "Faire un doctorat à l'ère des LLM : usage responsable de l'IA générative pour la recherche scientifique",
+    "url": "https://www.universite-paris-saclay.fr/sites/default/files/2026-09/presentation_usage_de_lia_doctorat_0.pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2026-09-01",
+    "scope": "departement",
+    "departement_raw": "Doctorat",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "L'IA est un assistant, pas un auteur ; ne jamais utiliser une phrase indéfendable devant le jury.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U029"
+   },
+   "fichier": "documents/U029_universite-paris-saclay.pdf",
+   "doctorat": "oui"
+  },
+  {
+   "id_recensement": "U030",
+   "champs": {
+    "institution_name": "Université Paris-Saclay",
+    "pays": "FR",
+    "titre": "Preparing a PhD in the age of LLMs: responsible use of generative AI for scientific research",
+    "url": "https://www.universite-paris-saclay.fr/sites/default/files/2026-09/2026_ai_for_phd_students_v2.eng__1.pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2026-09-01",
+    "scope": "departement",
+    "departement_raw": "Doctorat",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Version anglaise du support doctoral, réalisée avec DataIA.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U030"
+   },
+   "fichier": "documents/U030_universite-paris-saclay.pdf",
+   "doctorat": "oui"
+  },
+  {
+   "id_recensement": "U031",
+   "champs": {
+    "institution_name": "Université Paris-Saclay",
+    "pays": "FR",
+    "titre": "AI & PhD (présentation)",
+    "url": "https://www.universite-paris-saclay.fr/en/doctoral-schools/sciences-and-technologies-information-and-communication",
+    "doc_type": "guide",
+    "date_publication_officielle": "2025-11-01",
+    "scope": "departement",
+    "departement_raw": "École doctorale STIC",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Présentation annoncée sur la page de l'ED ; PDF non localisé.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U031"
+   },
+   "fichier": "",
+   "doctorat": "oui"
+  },
+  {
+   "id_recensement": "U032",
+   "champs": {
+    "institution_name": "Université de Versailles Saint-Quentin",
+    "pays": "FR",
+    "titre": "Charte sur l'usage de l'IA à l'ISM-IAE",
+    "url": "https://www.ism-iae.uvsq.fr/lintelligence-artificielle-a-lism-iae-1",
+    "doc_type": "charte",
+    "date_publication_officielle": null,
+    "scope": "departement",
+    "departement_raw": "ISM-IAE",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Charte de composante intégrée au règlement des études.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U032"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U033",
+   "champs": {
+    "institution_name": "Université PSL",
+    "pays": "FR",
+    "titre": "Charte du doctorat (section 2.7 Usages de l'intelligence artificielle générative)",
+    "url": "https://static.psl.eu/sites/default/files/2026-07/ndeg_20-2026.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-06-01",
+    "scope": "departement",
+    "departement_raw": "Écoles doctorales PSL",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Section 2.7 Usages de l'intelligence artificielle générative, dont certaines dispositions sont obligatoires ; charte révisée approuvée par le CA (délibération 81-2025, février 2026).",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U033"
+   },
+   "fichier": "documents/U033_universite-psl.pdf",
+   "doctorat": "oui"
+  },
+  {
+   "id_recensement": "U035",
+   "champs": {
+    "institution_name": "Institut Polytechnique de Paris",
+    "pays": "FR",
+    "titre": "Charte Institut Mines-Télécom de bonne utilisation des systèmes d'intelligences artificielles génératives en formation",
+    "url": "https://moodle.ip-paris.fr/pluginfile.php/160687/mod_label/intro/Charte%20IMT%20IA.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2024-06-01",
+    "scope": "departement",
+    "departement_raw": "Institut Mines-Télécom (Moodle IP Paris)",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Charte de l'IMT hébergée par IP Paris ; pas de charte propre trouvée.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U035"
+   },
+   "fichier": "documents/U035_institut-polytechnique-de-paris.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U037",
+   "champs": {
+    "institution_name": "CY Cergy Paris Université",
+    "pays": "FR",
+    "titre": "Règlement des examens de CY Cergy Paris Université",
+    "url": "https://cyiut.cyu.fr/medias/fichier/reglement-des-examens-cy-2024_1732798360031-pdf?ID_FICHE=7919&INLINE=FALSE",
+    "doc_type": "reglement",
+    "date_publication_officielle": "2024-07-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Section VI Fraude, plagiat et intelligence artificielle ; adopté le 2 juillet 2024.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U037"
+   },
+   "fichier": "documents/U037_cy-cergy-paris-universite.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U038",
+   "champs": {
+    "institution_name": "Université Gustave Eiffel",
+    "pays": "FR",
+    "titre": "Charte IA de l'Université Gustave Eiffel",
+    "url": "https://genie-urbain.univ-gustave-eiffel.fr/evenements/actualites/retour-sur-la-journee-ia-dans-lenseignement-superieur",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-11-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Présentée le 04/11/2025 ; texte non trouvé.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U038"
+   },
+   "fichier": "",
+   "doctorat": "à confirmer"
+  },
+  {
+   "id_recensement": "U039",
+   "champs": {
+    "institution_name": "Université d'Évry Paris-Saclay",
+    "pays": "FR",
+    "titre": "Charte d'usage de l'IA générative d'Évry-Sénart Sciences et Innovation",
+    "url": "https://www.univ-paris8.fr/IMG/pdf/11_references_bibliographie.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-03-01",
+    "scope": "departement",
+    "departement_raw": "Évry-Sénart Sciences et Innovation",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Citée seulement dans la bibliographie de Paris 8 (lien vers cette bibliographie).",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U039"
+   },
+   "fichier": "documents/U039_universite-d-evry-paris-saclay.pdf",
+   "doctorat": "à confirmer"
+  },
+  {
+   "id_recensement": "U040",
+   "champs": {
+    "institution_name": "EHESS",
+    "pays": "FR",
+    "titre": "Charte du doctorat (EHESS, ED 286)",
+    "url": "https://www.ehess.fr/upload/docs/application/pdf/2026-04/charte_du_doctorat_ed286.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-06-01",
+    "scope": "departement",
+    "departement_raw": "École doctorale de l'EHESS (ED 286)",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Section 2.1.2 L'intelligence artificielle : l'EHESS sensibilise ses doctorants à l'usage des outils d'IA ; déclaration de l'outil et relecture critique.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U040"
+   },
+   "fichier": "documents/U040_ehess.pdf",
+   "doctorat": "oui"
+  },
+  {
+   "id_recensement": "U042",
+   "champs": {
+    "institution_name": "Université de Lille",
+    "pays": "FR",
+    "titre": "Charte des bonnes pratiques d'utilisation des intelligences artificielles génératives dans les travaux pédagogiques",
+    "url": "https://egbsl.univ-lille.fr/fileadmin/user_upload/edbsl/Documents/Soutenance/Charte_SIAG-UdL-Mars2025.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-03-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "PDF hébergé dans la rubrique soutenance de l'ED Biologie-Santé ; copie sur le site du DEUST infrastructures numériques.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U042"
+   },
+   "fichier": "documents/U042_universite-de-lille.pdf",
+   "doctorat": "partiel"
+  },
+  {
+   "id_recensement": "U044",
+   "champs": {
+    "institution_name": "Université de Picardie Jules Verne",
+    "pays": "FR",
+    "titre": "Charte de bonnes pratiques pour l'usage des intelligences artificielles génératives",
+    "url": "https://www.u-picardie.fr/sites/default/files/media/2026-04/charte-ia.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-03-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Adaptation de la proposition DemoES ; CA du 12/03/2026.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U044"
+   },
+   "fichier": "documents/U044_universite-de-picardie-jules-verne.pdf",
+   "doctorat": "à confirmer"
+  },
+  {
+   "id_recensement": "U046",
+   "champs": {
+    "institution_name": "Université de technologie de Belfort-Montbéliard",
+    "pays": "FR",
+    "titre": "Charte de l'usage de l'intelligence artificielle générative à l'UTBM (V5)",
+    "url": "https://www.utbm.fr/wp-content/uploads/2025/09/CharteIAG_UTBM_V5.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-09-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "L'IA prolonge le jugement scientifique sans s'y substituer.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U046"
+   },
+   "fichier": "documents/U046_universite-de-technologie-de-belfort-mon.pdf",
+   "doctorat": "à confirmer"
+  },
+  {
+   "id_recensement": "U048",
+   "champs": {
+    "institution_name": "Université de Strasbourg",
+    "pays": "FR",
+    "titre": "Guide de démarrage rapide de l'IA conversationnelle de l'Unistra (chatbot)",
+    "url": "https://documentation.unistra.fr/DNUM/Intelligence_artificielle/guide_rapide_IA?V=pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2026-09-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Accès au chatbot institutionnel, usages en recherche ; date à confirmer.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U048"
+   },
+   "fichier": "documents/U048_universite-de-strasbourg.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U049",
+   "champs": {
+    "institution_name": "Université de Strasbourg",
+    "pays": "FR",
+    "titre": "Cadre d'usage de l'intelligence artificielle",
+    "url": "https://langues.unistra.fr/websites/lge/langues/actus-agenda/2025-2026/CADRE_D_USAGE_DE_L_INTELLIGENCE_ARTIFICIELLE.pdf",
+    "doc_type": "cadre",
+    "date_publication_officielle": "2025-10-01",
+    "scope": "departement",
+    "departement_raw": "Faculté des langues",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "L'autorisation d'usage relève exclusivement de l'enseignant.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U049"
+   },
+   "fichier": "documents/U049_universite-de-strasbourg.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U051",
+   "champs": {
+    "institution_name": "Université de Lorraine",
+    "pays": "FR",
+    "titre": "Charte des bons usages de l'intelligence artificielle, master Urbanisme et aménagement",
+    "url": "https://shs-metz.univ-lorraine.fr/wp-content/uploads/2026/03/charte-des-bons-usages_ia.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-03-01",
+    "scope": "departement",
+    "departement_raw": "Département de géographie (Metz)",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Annexe : déclaration d'usage de l'IA à joindre aux travaux.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U051"
+   },
+   "fichier": "documents/U051_universite-de-lorraine.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U052",
+   "champs": {
+    "institution_name": "Université de Lorraine",
+    "pays": "FR",
+    "titre": "Livre blanc : pourquoi un cadre d'usage de l'IAG à l'Université de Lorraine",
+    "url": "https://www.univ-lorraine.fr/wp-content/uploads/2026/05/livre-blanc-iag-ul.pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2026-05-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Opportunités et risques, littératie en IA, accompagnement de la transformation ; titre reconstitué depuis le sommaire.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U052"
+   },
+   "fichier": "documents/U052_universite-de-lorraine.pdf",
+   "doctorat": "à confirmer"
+  },
+  {
+   "id_recensement": "U053",
+   "champs": {
+    "institution_name": "Université de Lorraine",
+    "pays": "FR",
+    "titre": "IAG dans l'enseignement supérieur, entre promesses et prudence (fiche de synthèse)",
+    "url": "https://sup.univ-lorraine.fr/wp-content/uploads/2025/11/FS_IAG.pdf",
+    "doc_type": "note",
+    "date_publication_officielle": "2025-11-01",
+    "scope": "departement",
+    "departement_raw": "Service d'appui à la pédagogie",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Fiche pédagogique.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U053"
+   },
+   "fichier": "documents/U053_universite-de-lorraine.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U054",
+   "champs": {
+    "institution_name": "Université de Lorraine",
+    "pays": "FR",
+    "titre": "Ouvroir de pédagogie potentielle (OuPéPo), récit n°4 : IAG, comment se positionner dans nos pratiques pédagogiques ?",
+    "url": "https://sup.univ-lorraine.fr/wp-content/uploads/2026/02/a4_oupepo-iag.pdf",
+    "doc_type": "note",
+    "date_publication_officielle": "2026-02-01",
+    "scope": "departement",
+    "departement_raw": "Service d'appui à la pédagogie",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Se positionner face à l'IAG dans ses pratiques pédagogiques.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U054"
+   },
+   "fichier": "documents/U054_universite-de-lorraine.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U056",
+   "champs": {
+    "institution_name": "Université de Caen Normandie",
+    "pays": "FR",
+    "titre": "Utilisation des IA génératives par les étudiants : former, prévenir et réagir aux abus",
+    "url": "https://pedagogie.unicaen.fr/wp-content/uploads/sites/24/2025/02/Note-information-IA-et-fraude.pdf",
+    "doc_type": "note",
+    "date_publication_officielle": "2025-02-01",
+    "scope": "departement",
+    "departement_raw": "CEMU, VP CFVU, DAJI",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Conditions d'usage fixées par l'enseignant, déclaration avec le prompt, procédure en cas de fraude.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U056"
+   },
+   "fichier": "documents/U056_universite-de-caen-normandie.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U059",
+   "champs": {
+    "institution_name": "Université de Rouen Normandie",
+    "pays": "FR",
+    "titre": "Charte d'usage de l'IA générative",
+    "url": "https://www.univ-rouen.fr/actualites/lurn-se-dote-dune-charte-dusage-de-lia-generative/",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-10-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Adoptée au CA du 2 octobre 2026.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U059"
+   },
+   "fichier": "",
+   "doctorat": "partiel"
+  },
+  {
+   "id_recensement": "U060",
+   "champs": {
+    "institution_name": "Normandie Université",
+    "pays": "FR",
+    "titre": "Compte rendu du CED du 28 septembre 2023 (point usage de l'IA en doctorat)",
+    "url": "https://www.normandie-univ.fr/wp-content/uploads/sites/72/2026/01/CR-CED-28-septembre-2023.pdf",
+    "doc_type": "note",
+    "date_publication_officielle": "2023-09-01",
+    "scope": "departement",
+    "departement_raw": "Collège des écoles doctorales normandes",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Discussion sur l'usage de l'IA en doctorat ; ce n'est pas une recommandation formelle.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U060"
+   },
+   "fichier": "documents/U060_normandie-universite.pdf",
+   "doctorat": "partiel"
+  },
+  {
+   "id_recensement": "U062",
+   "champs": {
+    "institution_name": "Université de Bretagne Occidentale",
+    "pays": "FR",
+    "titre": "Charte d'usage des ressources informatiques et numériques à l'Université de Brest (section 11 Utilisation de l'IA générative)",
+    "url": "https://www.univ-brest.fr/sites/nouveau.univ-brest.fr/files/2026-03/Charte-numerique-UBO_2026.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-03-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Charte numérique générale avec section IAG.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U062"
+   },
+   "fichier": "documents/U062_universite-de-bretagne-occidentale.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U064",
+   "champs": {
+    "institution_name": "Université d'Angers",
+    "pays": "FR",
+    "titre": "Charte d'utilisation de l'IA générative (Université d'Angers)",
+    "url": "https://bienvenue.univ-angers.fr/wp-content/uploads/sites/30/2026/06/POLYTECH-Charte-IA.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-10-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Usage raisonné, équitable et soutenable de l'IAG dans les pratiques pédagogiques ; fichier hébergé sur le site Polytech.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U064"
+   },
+   "fichier": "documents/U064_universite-d-angers.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U066",
+   "champs": {
+    "institution_name": "Établissements doctoraux des Pays de la Loire (dont Nantes Université)",
+    "pays": "FR",
+    "titre": "Règlement intérieur du conseil (mise à jour du 5 décembre 2025)",
+    "url": "https://ed-vaame.doctorat-paysdelaloire.fr/medias/fichier/ri-conseil-maj-du-5-decembre-2025_1770642789567?INLINE=FALSE",
+    "doc_type": "reglement",
+    "date_publication_officielle": "2025-12-01",
+    "scope": "departement",
+    "departement_raw": "École doctorale VAAME",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Toute utilisation de l'IAG dans les travaux de thèse est encadrée par le règlement intérieur de l'ED 642 VAAME (Végétal, animal, aliment, mer, environnement).",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U066"
+   },
+   "fichier": "documents/U066_etablissements-doctoraux-des-pays-de-la-.pdf",
+   "doctorat": "oui"
+  },
+  {
+   "id_recensement": "U067",
+   "champs": {
+    "institution_name": "Université de Bordeaux",
+    "pays": "FR",
+    "titre": "Fiche IA et bonnes pratiques (mise à jour juin 2026)",
+    "url": "https://enseigner.u-bordeaux.fr/application/files/8117/8461/9275/Fiche_IA_et_bonnes_pratiques-MAJ-juin-2026.pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2026-06-01",
+    "scope": "departement",
+    "departement_raw": "Mission d'appui à la pédagogie",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Données, vérification, biais, citation de l'outil utilisé.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U067"
+   },
+   "fichier": "documents/U067_universite-de-bordeaux.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U068",
+   "champs": {
+    "institution_name": "Université de Bordeaux",
+    "pays": "FR",
+    "titre": "Stratégies adaptées à l'ère de l'IA (mise à jour juillet 2026)",
+    "url": "https://enseigner.u-bordeaux.fr/application/files/9217/8461/9276/Strategies_adaptees_a_lere_de_lIA-MAJ-juillet2026.pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2026-07-01",
+    "scope": "departement",
+    "departement_raw": "Mission d'appui à la pédagogie",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Décourager, tolérer ou intégrer l'IAG ; déconseille les détecteurs.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U068"
+   },
+   "fichier": "documents/U068_universite-de-bordeaux.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U072",
+   "champs": {
+    "institution_name": "Université de Montpellier",
+    "pays": "FR",
+    "titre": "Principes pour l'usage de l'IA dans la formation (7 principes)",
+    "url": "https://numerique.umontpellier.fr/wp-content/uploads/2026/07/Poster-PedagonUM-2026-7-Principes.pdf",
+    "doc_type": "cadre",
+    "date_publication_officielle": "2025-01-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Voté à l'unanimité ; le PDF est un poster de présentation des principes.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U072"
+   },
+   "fichier": "documents/U072_universite-de-montpellier.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U073",
+   "champs": {
+    "institution_name": "Université de Montpellier",
+    "pays": "FR",
+    "titre": "Consignes d'utilisation de l'intelligence artificielle générative pour la rédaction de travaux universitaires",
+    "url": "https://pharmacie.edu.umontpellier.fr/files/2026/04/VDEFConsignes-IA_Pharma_2025.pdf",
+    "doc_type": "lignes_directrices",
+    "date_publication_officielle": "2025-12-01",
+    "scope": "departement",
+    "departement_raw": "Faculté de pharmacie",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "IAG autorisée comme assistance ; une thèse d'exercice avec IA non déclarée n'est pas recevable.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U073"
+   },
+   "fichier": "documents/U073_universite-de-montpellier.pdf",
+   "doctorat": "partiel"
+  },
+  {
+   "id_recensement": "U074",
+   "champs": {
+    "institution_name": "Aix-Marseille Université",
+    "pays": "FR",
+    "titre": "UFR Sciences, charte IAg (approuvée en conseil d'UFR du 10 juillet 2026)",
+    "url": "https://sciences.univ-amu.fr/sites/default/files/ressources_docs/UFR%20Sciences%20-%20Charte%20IAg%20-%20Approuv%C3%A9%20en%20CUFR%20du%2010%20juillet%202026.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-07-01",
+    "scope": "departement",
+    "departement_raw": "UFR Sciences",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Relecture critique obligatoire, sobriété numérique.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U074"
+   },
+   "fichier": "documents/U074_aix-marseille-universite.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U075",
+   "champs": {
+    "institution_name": "Aix-Marseille Université",
+    "pays": "FR",
+    "titre": "idIA, la charte",
+    "url": "https://observatoire-ia-formation.univ-amu.fr/not-s3-storage/youzify/members/38/idIA-La-Charte.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": null,
+    "scope": "departement",
+    "departement_raw": "École de journalisme",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Rédigée par et pour les étudiants ; date et statut à confirmer.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U075"
+   },
+   "fichier": "documents/U075_aix-marseille-universite.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U077",
+   "champs": {
+    "institution_name": "Université Côte d'Azur",
+    "pays": "FR",
+    "titre": "Charte Intelligence artificielle, enseignement et apprentissage",
+    "url": "https://univ-cotedazur.fr/universite-cote-dazur-adopte-sa-charte-intelligence-artificielle-enseignement-et-apprentissage",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-01-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Usage raisonné, équitable et soutenable ; texte dans l'espace Moodle Pédagog'IA.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U077"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U078",
+   "champs": {
+    "institution_name": "Université Côte d'Azur",
+    "pays": "FR",
+    "titre": "Manifesto IA dans l'enseignement supérieur (EFELIA), CAC 2025-33",
+    "url": "https://univ-cotedazur.fr/medias/fichier/cac-2025-33-manifesto-efelia_1768308447307-pdf",
+    "doc_type": "cadre",
+    "date_publication_officielle": "2025-12-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Texte de principe auquel la charte est subordonnée.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U078"
+   },
+   "fichier": "documents/U078_universite-cote-d-azur.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U079",
+   "champs": {
+    "institution_name": "Université Côte d'Azur",
+    "pays": "FR",
+    "titre": "Charte IA des formations Sciences de la vie",
+    "url": "https://univ-cotedazur.fr/portails/portail-sciences-de-la-vie/documents-utiles/charte-ia-du-departement-sv",
+    "doc_type": "charte",
+    "date_publication_officielle": null,
+    "scope": "departement",
+    "departement_raw": "Département Sciences de la vie",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Charte de composante ; contenu et date non lus.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U079"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U083",
+   "champs": {
+    "institution_name": "Université Lumière Lyon 2",
+    "pays": "FR",
+    "titre": "IA génératives : quels repères pour l'enseignement à l'ULL2 ? (Repères IA ULL2, V3)",
+    "url": "https://moodle-ouvert.univ-lyon2.fr/pluginfile.php/282662/mod_resource/content/11/Repe%CC%80res-IA_ULL2_2024-06_V3.pdf",
+    "doc_type": "lignes_directrices",
+    "date_publication_officielle": "2024-06-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Repères pour l'enseignement, les devoirs et les examens, présentés comme provisoires.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U083"
+   },
+   "fichier": "documents/U083_universite-lumiere-lyon-2.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U085",
+   "champs": {
+    "institution_name": "Université Grenoble Alpes",
+    "pays": "FR",
+    "titre": "Journée pédagogique EUT 2026 : usages de l'IA, des cadrages institutionnels (présentation)",
+    "url": "https://eut.univ-grenoble-alpes.fr/l-eut/nos-articles/03-jpeut2026-af-1758595.kjsp",
+    "doc_type": "note",
+    "date_publication_officielle": "2025-10-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Présente le cadrage IA de l'UGA et les recommandations pédagogiques.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U085"
+   },
+   "fichier": "documents/U085_universite-grenoble-alpes.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U086",
+   "champs": {
+    "institution_name": "Université Grenoble Alpes",
+    "pays": "FR",
+    "titre": "Charte IA (usage de l'IA générative dans les travaux universitaires)",
+    "url": "https://llasic.univ-grenoble-alpes.fr/ufr-llasic/charte-ia--1567289.kjsp",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-03-01",
+    "scope": "departement",
+    "departement_raw": "UFR LLASIC",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Consigne de l'enseignant prioritaire, rédaction automatique proscrite.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U086"
+   },
+   "fichier": "documents/U086_universite-grenoble-alpes.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U087",
+   "champs": {
+    "institution_name": "Université Savoie Mont Blanc",
+    "pays": "FR",
+    "titre": "Charte des usages de l'intelligence artificielle (IA) pour l'USMB",
+    "url": "https://www.univ-smb.fr/juridique/download/675/2026-03-05/15255/deliberation-cfvu-05-03-2026_3-2_charte-des-usages-de-lintelligence-artificielle-ia-pour-lusmb.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-03-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Déclaration de l'usage dans l'engagement de non-plagiat ; CA du 21/04/2026.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U087"
+   },
+   "fichier": "documents/U087_universite-savoie-mont-blanc.pdf",
+   "doctorat": "à confirmer"
+  },
+  {
+   "id_recensement": "U088",
+   "champs": {
+    "institution_name": "Université de La Réunion",
+    "pays": "FR",
+    "titre": "Charte sur l'utilisation de l'IA générative au sein de l'Université (v1)",
+    "url": "https://www.univ-reunion.fr/wp-content/uploads/2026/03/Charte-IA-UR-v1-12-2025.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-12-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Section VI consacrée à l'activité de recherche.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U088"
+   },
+   "fichier": "documents/U088_universite-de-la-reunion.pdf",
+   "doctorat": "partiel"
+  },
+  {
+   "id_recensement": "U089",
+   "champs": {
+    "institution_name": "Université de Perpignan Via Domitia",
+    "pays": "FR",
+    "titre": "Charte sur un usage responsable de l'intelligence artificielle générative à l'UPVD",
+    "url": "https://www.univ-perp.fr/medias/fichier/doc-9-charte-ia_1773757956777-pdf?ID_FICHE=1057443&INLINE=FALSE",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-03-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Principes curiosité, transparence, précaution, parcimonie ; IAG non souveraines interdites à usage professionnel.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U089"
+   },
+   "fichier": "documents/U089_universite-de-perpignan-via-domitia.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U091",
+   "champs": {
+    "institution_name": "Nantes Université",
+    "pays": "FR",
+    "titre": "Nantes Université s'engage pour une utilisation responsable et inclusive des IA génératives",
+    "url": "https://www.univ-nantes.fr/universite/vision-strategie-et-grands-projets/nantes-universite-sengage-pour-une-utilisation-responsable-et-inclusive-des-iagen",
+    "doc_type": "principes",
+    "date_publication_officielle": "2025",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Quatre principes dont responsabilité partagée, transparence et intégrité ; Duck.ai recommandé en pédagogie.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U091"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U092",
+   "champs": {
+    "institution_name": "Nantes Université",
+    "pays": "FR",
+    "titre": "Pour un positionnement institutionnel et durable des usages des intelligences artificielles génératives (IAGen) à Nantes Université",
+    "url": "https://cdp.univ-nantes.fr/medias/fichier/gtiagen-noteopportunite-20250107_1736260005480-pdf?ID_FICHE=1799235&INLINE=FALSE",
+    "doc_type": "note",
+    "date_publication_officielle": "2025-01-01",
+    "scope": "departement",
+    "departement_raw": "Groupe de travail IAGen",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Premières balises d'un usage responsable, présentées au conseil académique ; titre déduit du nom de fichier.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U092"
+   },
+   "fichier": "documents/U092_nantes-universite.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U093",
+   "champs": {
+    "institution_name": "Nantes Université",
+    "pays": "FR",
+    "titre": "Ressources, outils et repères sur les IAGen pour la pédagogie",
+    "url": "https://enseigner.univ-nantes.fr/outils-ressources/ressources-pedagogiques/ressources-outils-sur-les-ia-generative-pour-la-pedagogie",
+    "doc_type": "guide",
+    "date_publication_officielle": null,
+    "scope": "departement",
+    "departement_raw": "Service pédagogie",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Gabarit de plan de cours, recommandations aux étudiants, échelle d'évaluation inspirée de l'AIAS.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U093"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U095",
+   "champs": {
+    "institution_name": "Université de Tours",
+    "pays": "FR",
+    "titre": "Charte d'encadrement des usages pédagogiques des intelligences artificielles génératives (IAG)",
+    "url": "https://pedagotheque.univ-tours.fr/pedagogie/ressources/charte-dencadrement-des-usages-pedagogiques-des-intelligences-artificielles-generatives",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-06-01",
+    "scope": "departement",
+    "departement_raw": "Vice-présidence innovation pédagogique",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Mise à jour annuelle par un comité de suivi ; recensée sur le portail DINUM.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U095"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U096",
+   "champs": {
+    "institution_name": "Université de Tours",
+    "pays": "FR",
+    "titre": "Charte d'utilisation de l'intelligence artificielle (services)",
+    "url": "https://www.magcentre.fr/380098-une-sorte-de-controle-antidopage-comment-luniversite-de-tours-bataille-face-a-lia-generative/",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-09-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Connue par la presse ; complète les documents étudiants et enseignants.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U096"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U100",
+   "champs": {
+    "institution_name": "Université Bourgogne Europe",
+    "pays": "FR",
+    "titre": "Charte de bon usage des moyens numériques (section IA générative)",
+    "url": "https://www.ube.fr/wp-content/uploads/2025/07/CA_08072025_delib5_nvelles_versions_chartes_num_UBE-1.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-07-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Pas de charte IA dédiée ; section IAG dans la charte numérique (délibération du 08/07/2025).",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U100"
+   },
+   "fichier": "documents/U100_universite-bourgogne-europe.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U101",
+   "champs": {
+    "institution_name": "Université Rennes 2",
+    "pays": "FR",
+    "titre": "Délibérations CFVU du 12/09/2025, dont le procès-verbal de la séance du 6 juin 2025 (débat IA)",
+    "url": "https://www.univ-rennes2.fr/system/files/UHB/DELIBERATIONS/CFVU/D%C3%A9lib%C3%A9rations%20CFVU_2025.09.12.pdf",
+    "doc_type": "note",
+    "date_publication_officielle": "2025-09-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "IAG en évaluation seulement avec accord exprès de l'enseignant ; première version de charte à retravailler.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U101"
+   },
+   "fichier": "documents/U101_universite-rennes-2.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U102",
+   "champs": {
+    "institution_name": "Université Rennes 2",
+    "pays": "FR",
+    "titre": "Intelligence artificielle générative (IAg) : guide d'avant usage",
+    "url": "https://dap.service.univ-rennes2.fr/print/pdf/node/347",
+    "doc_type": "guide",
+    "date_publication_officielle": "2025",
+    "scope": "departement",
+    "departement_raw": "Direction d'appui à la pédagogie",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Renvoie à la charte IA et au règlement des études.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U102"
+   },
+   "fichier": "documents/U102_universite-rennes-2.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U103",
+   "champs": {
+    "institution_name": "Université Rennes 2",
+    "pays": "FR",
+    "titre": "Utiliser l'intelligence artificielle (IA) dans ses études",
+    "url": "https://tutos.bu.univ-rennes2.fr/c.php?g=719364&p=5324921",
+    "doc_type": "guide",
+    "date_publication_officielle": "2025",
+    "scope": "departement",
+    "departement_raw": "Bibliothèque universitaire",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Tutoriel BU rappelant l'article 6.5.3.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U103"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U104",
+   "champs": {
+    "institution_name": "Université de Rennes",
+    "pays": "FR",
+    "titre": "Charte sur l'utilisation des intelligences artificielles génératives (IAg) de l'Université",
+    "url": "https://iode.univ-rennes.fr/actualites/sandrine-turgis-et-tanguy-allain-membres-du-comite-strategique-pour-lia-de-luniversite",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-06-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Présentée au CA du 26/06/2025 ; texte intégral non trouvé.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U104"
+   },
+   "fichier": "",
+   "doctorat": "à confirmer"
+  },
+  {
+   "id_recensement": "U105",
+   "champs": {
+    "institution_name": "Université Le Havre Normandie",
+    "pays": "FR",
+    "titre": "Guide pour l'utilisation des intelligences artificielles génératives",
+    "url": "https://www.univ-lehavre.fr/wp-content/uploads/2025/09/Guide-des-usages-IA-VF.pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2025-09-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Guide d'usage pour la communauté ; responsabilité de l'utilisateur, pas de données confidentielles.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U105"
+   },
+   "fichier": "documents/U105_universite-le-havre-normandie.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U106",
+   "champs": {
+    "institution_name": "La Rochelle Université",
+    "pays": "FR",
+    "titre": "Recueil des actes administratifs n°593 (règles de contrôle des connaissances, section plagiat et IA)",
+    "url": "https://www.univ-larochelle.fr/wp-content/uploads/RAA-593-du-26-juin-2026.pdf",
+    "doc_type": "reglement",
+    "date_publication_officielle": "2026-06-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Disposition IA dans les règles d'examen (CFVU du 03/02/2026) ; pas de charte dédiée.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U106"
+   },
+   "fichier": "documents/U106_la-rochelle-universite.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U107",
+   "champs": {
+    "institution_name": "Université Bretagne Sud",
+    "pays": "FR",
+    "titre": "Étudiants : mémo pour un usage responsable des IA génératives à l'université",
+    "url": "https://sup-ubs.fr/documentation/memo-pour-un-usage-responsable-des-iag-a-luniversite/",
+    "doc_type": "guide",
+    "date_publication_officielle": "2025-11-01",
+    "scope": "departement",
+    "departement_raw": "Service universitaire de pédagogie",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Checklist avant, pendant, après ; déclarer tout usage de l'IAG.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U107"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U108",
+   "champs": {
+    "institution_name": "Université de Pau et des Pays de l'Adour",
+    "pays": "FR",
+    "titre": "Charte des examens de l'UPPA (actualisation, clause IAg)",
+    "url": "https://formation.univ-pau.fr/_shared-resource/all/Publique%20GED/Base%20documentaire/Espaces%20de%20publication/Public/Communication/Documents%20UPPA%20Publics/Recueil%20actes%20administratifs/Extraits%20des%20d%C3%A9lib%C3%A9rations/Commission%20formation%20et%20vie%20universitaire%20(ACR)/2025/06%20-%20CFVU%20du%2025%20juin%202025%20-%20Publi%C3%A9%20le%2011%20et%20le%2018%20juillet%202025/052%20Actualisation%20charte%20des%20examens%20UPPA.pdf?download=true",
+    "doc_type": "reglement",
+    "date_publication_officielle": "2025-06-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "IAG interdite sauf autorisation expresse, sanctionnée comme le plagiat ; charte IA prévue fin 2026 (plan HRS4R).",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U108"
+   },
+   "fichier": "documents/U108_universite-de-pau-et-des-pays-de-l-adour.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U109",
+   "champs": {
+    "institution_name": "Université Toulouse Jean Jaurès",
+    "pays": "FR",
+    "titre": "Modalités de contrôle des connaissances et des compétences : contrôle continu (clause IAg)",
+    "url": "https://www.univ-tlse2.fr/accueil/formation-insertion/inscriptions-scolarite/modalites-controle-connaissances-competences-mcc-controle-continu",
+    "doc_type": "reglement",
+    "date_publication_officielle": null,
+    "scope": "departement",
+    "departement_raw": "Scolarité",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Sans précision dans les MCCC, l'usage de l'IAG n'est pas présumé autorisé ; charte en cours d'élaboration (octobre 2025).",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U109"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U110",
+   "champs": {
+    "institution_name": "Université Bordeaux Montaigne",
+    "pays": "FR",
+    "titre": "Usage de l'intelligence artificielle (engagement collectif IA et recherche)",
+    "url": "https://www.u-bordeaux-montaigne.fr/fr/universite/nos-engagements/usage-de-l-intelligence-artificielle.html",
+    "doc_type": "cadre",
+    "date_publication_officielle": "2026-05-01",
+    "scope": "departement",
+    "departement_raw": "Commission de la recherche",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Interdit l'IA pour l'écriture et la création originales ; usage d'assistance encadré par trois tests ; du master aux enseignants-chercheurs.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U110"
+   },
+   "fichier": "",
+   "doctorat": "partiel"
+  },
+  {
+   "id_recensement": "U111",
+   "champs": {
+    "institution_name": "Université de Nîmes",
+    "pays": "FR",
+    "titre": "Règlement général des études 2025-2026 (clause IA, délibération 2025-60)",
+    "url": "https://www.unimes.fr/_attachment/nouvelle-faq-119/2025-60%20Approbation%20du%20r%C3%A8glement%20g%C3%A9n%C3%A9ral%20des%20%C3%A9tudes%202025-2026_compressed.pdf?download=true",
+    "doc_type": "reglement",
+    "date_publication_officielle": "2025",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Tout usage d'IA à un examen est traité comme une suspicion de fraude.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U111"
+   },
+   "fichier": "documents/U111_universite-de-nimes.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U112",
+   "champs": {
+    "institution_name": "Université de Toulon",
+    "pays": "FR",
+    "titre": "Charte des publications scientifiques de l'Université de Toulon (clause IA)",
+    "url": "https://www.univ-tln.fr/wp-content/uploads/charte-signature-publication-utln.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-03-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Adoptée par la commission de la recherche le 19/03/2026 ; outil IA à déclarer en méthodes, un chatbot ne peut pas être auteur.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U112"
+   },
+   "fichier": "documents/U112_universite-de-toulon.pdf",
+   "doctorat": "partiel"
+  },
+  {
+   "id_recensement": "U113",
+   "champs": {
+    "institution_name": "Université de Limoges",
+    "pays": "FR",
+    "titre": "La charte de bon usage de l'intelligence artificielle (annexe 7 du RGE 2026-2027)",
+    "url": "https://www.unilim.fr/wp-content/uploads/sites/8/2026/07/RGE-2026-2027_juin-2026.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-07-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "L'IAG soutient sans se substituer à l'effort intellectuel ; CA du 3 juillet 2026.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U113"
+   },
+   "fichier": "documents/U113_universite-de-limoges.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U114",
+   "champs": {
+    "institution_name": "Université Jean Moulin Lyon 3",
+    "pays": "FR",
+    "titre": "Charte pour un usage raisonné de l'IA dans les pratiques pédagogiques (annexe aux règlements des études)",
+    "url": "https://www.univ-lyon3.fr/medias/fichier/iut-remccc-25-26-but-info-comm-lyon_1759328773519-pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-09-01",
+    "scope": "departement",
+    "departement_raw": "IUT",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Transparence obligatoire, grille d'usages ; titre reconstitué.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U114"
+   },
+   "fichier": "documents/U114_universite-jean-moulin-lyon-3.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U115",
+   "champs": {
+    "institution_name": "Université Jean Monnet Saint-Étienne",
+    "pays": "FR",
+    "titre": "Règlement général des études 2025-2026 (clause IA)",
+    "url": "https://www.iut.univ-st-etienne.fr/_attachment/nouvel-article-31/UJM%20-%20RGE%202025-2026%20-%20V2%2014022025.pdf?download=true",
+    "doc_type": "reglement",
+    "date_publication_officielle": "2025-02-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Un contenu généré par IA ne peut pas être présenté comme une œuvre humaine.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U115"
+   },
+   "fichier": "documents/U115_universite-jean-monnet-saint-etienne.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U116",
+   "champs": {
+    "institution_name": "Université Jean Monnet Saint-Étienne",
+    "pays": "FR",
+    "titre": "Charte de la faculté de médecine Jacques Lisfranc (clause IA)",
+    "url": "https://medecine.univ-st-etienne.fr/_attachment/nouvel-article-27/Charte%20%C3%A9thique%20et%20d%C3%A9onto.pdf?download=true",
+    "doc_type": "charte",
+    "date_publication_officielle": "2023-11-01",
+    "scope": "departement",
+    "departement_raw": "Faculté de médecine Jacques Lisfranc",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Usage des logiciels d'IA encadré ; charte votée le 15/11/2023.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U116"
+   },
+   "fichier": "documents/U116_universite-jean-monnet-saint-etienne.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U117",
+   "champs": {
+    "institution_name": "Université Claude Bernard Lyon 1",
+    "pays": "FR",
+    "titre": "Charte IA de l'université (cadre de référence pour un usage éthique, sûr et souverain de l'IAG)",
+    "url": "https://ia.univ-lyon1.fr/",
+    "doc_type": "charte",
+    "date_publication_officielle": null,
+    "scope": "departement",
+    "departement_raw": "Cellule IA et données",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Liste d'outils préconisés, tolérés ou interdits ; texte et date non trouvés.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U117"
+   },
+   "fichier": "",
+   "doctorat": "à confirmer"
+  },
+  {
+   "id_recensement": "U118",
+   "champs": {
+    "institution_name": "Aix-Marseille Université",
+    "pays": "FR",
+    "titre": "Charte des étudiants et stagiaires (clause IA)",
+    "url": "https://www.univ-amu.fr/system/files/media-ressource/20250517_CA_Charte%20%C3%A9tudiants%20et%20stagiaires.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-06-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Pas d'usage d'IA pour les travaux évalués, sauf exception.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U118"
+   },
+   "fichier": "documents/U118_aix-marseille-universite.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U119",
+   "champs": {
+    "institution_name": "Université Grenoble Alpes",
+    "pays": "FR",
+    "titre": "Cadre général de l'Université Grenoble Alpes concernant l'apport et les usages recommandés de l'intelligence artificielle pour conduire et réaliser ses missions",
+    "url": "https://www.univ-grenoble-alpes.fr/medias/fichier/cadre-reference-ia_1767977859288-pdf?INLINE=FALSE",
+    "doc_type": "cadre",
+    "date_publication_officielle": "2026-01-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Cadre évolutif couvrant enseignement, recherche et administration.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U119"
+   },
+   "fichier": "documents/U119_universite-grenoble-alpes.pdf",
+   "doctorat": "à confirmer"
+  },
+  {
+   "id_recensement": "U120",
+   "champs": {
+    "institution_name": "Normandie Université",
+    "pays": "FR",
+    "titre": "Compte rendu du CED du 19 mai 2025 (usage de l'IA dans les thèses)",
+    "url": "https://www.normandie-univ.fr/wp-content/uploads/sites/72/2025/06/CR-CED-du-19-mai-2025.pdf",
+    "doc_type": "note",
+    "date_publication_officielle": "2025-05-01",
+    "scope": "departement",
+    "departement_raw": "Collège des écoles doctorales normandes",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Approche par ED retenue ; une ED exige une page en début de thèse signalant l'usage de ChatGPT.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U120"
+   },
+   "fichier": "documents/U120_normandie-universite.pdf",
+   "doctorat": "oui"
+  },
+  {
+   "id_recensement": "U121",
+   "champs": {
+    "institution_name": "Université Bourgogne Europe / UBFC",
+    "pays": "FR",
+    "titre": "Artificial intelligence in doctoral research: opportunities, challenges and limitations (Doctoral Welcome Day)",
+    "url": "https://collegedoctoral.ubfc.fr/wp-content/uploads/sites/41/2025/12/Conference-O.-Narsis_compressed.pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2025-11-01",
+    "scope": "departement",
+    "departement_raw": "Collège doctoral UBFC",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Support de conférence, ni charte ni règle.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U121"
+   },
+   "fichier": "documents/U121_universite-bourgogne-europe-ubfc.pdf",
+   "doctorat": "oui"
+  },
+  {
+   "id_recensement": "U126",
+   "champs": {
+    "institution_name": "Université Paris Nanterre",
+    "pays": "FR",
+    "titre": "Suggestions de formulations concernant l'usage de l'IA dans les M3C spécifiques (LMD 2026-2027)",
+    "url": "https://ufr-segmi.parisnanterre.fr/medias/fichier/m3c-ia-suggestions-de-formulations-concernant-l-usage-de-l-ia-dans-les-m3c-specifiques-lmd-26-27_1778508729488-docx",
+    "doc_type": "note",
+    "date_publication_officielle": "2026-05-01",
+    "scope": "departement",
+    "departement_raw": "UFR SEGMI",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Trois formulations pour le contrôle continu (IA autorisée pour des tâches listées, interdite, usage partiel).",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U126"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U127",
+   "champs": {
+    "institution_name": "Université de Haute-Alsace",
+    "pays": "FR",
+    "titre": "Citer ses sources à l'heure des IAG",
+    "url": "https://zenodo.org/records/13747398/files/fiche_Citer_sources_20240604.pdf?download=1",
+    "doc_type": "guide",
+    "date_publication_officielle": "2024-05-01",
+    "scope": "departement",
+    "departement_raw": "Bibliothèques BNU, Unistra, UHA et Université de Lorraine",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Fiche coécrite par des bibliothèques du Grand Est, licence CC BY-SA.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U127"
+   },
+   "fichier": "documents/U127_universite-de-haute-alsace.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U128",
+   "champs": {
+    "institution_name": "Université de Haute-Alsace",
+    "pays": "FR",
+    "titre": "L'intelligence artificielle et le bibliothécaire (fiches guides)",
+    "url": "https://zenodo.org/records/13751602/files/IA_et_aide_rech_documentaire.pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2024-07-01",
+    "scope": "departement",
+    "departement_raw": "Bibliothèques BNU, Unistra, UHA et Université de Lorraine",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Recherche documentaire, citation et vérification des sources avec l'IA.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U128"
+   },
+   "fichier": "documents/U128_universite-de-haute-alsace.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U129",
+   "champs": {
+    "institution_name": "Université de la Polynésie française",
+    "pays": "FR",
+    "titre": "Règlement général des études 2025-2026 (charte du bon usage de l'IA générative en annexe)",
+    "url": "https://www.upf.pf/sites/default/files/2025-09/RGE%202025-2026.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-09-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Approuvé par la CFVU du 16/09/2025 ; plagiat et usage d'IA non autorisé assimilés à une fraude ; charte annexée.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U129"
+   },
+   "fichier": "documents/U129_universite-de-la-polynesie-francaise.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "U131",
+   "champs": {
+    "institution_name": "Université de la Nouvelle-Calédonie",
+    "pays": "FR",
+    "titre": "Charte encadrant les usages de l'IA (titre inconnu)",
+    "url": "https://la1ere.franceinfo.fr/nouvellecaledonie/c-est-la-fin-du-cours-magistral-comment-l-ia-en-nouvelle-caledonie-casse-les-codes-du-systeme-educatif-3-3-1744455.html",
+    "doc_type": "charte",
+    "date_publication_officielle": null,
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Vote récent rapporté par la presse ; texte et délibération non trouvés.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U131"
+   },
+   "fichier": "",
+   "doctorat": "à confirmer"
+  },
+  {
+   "id_recensement": "U132",
+   "champs": {
+    "institution_name": "Université d'Artois",
+    "pays": "FR",
+    "titre": "Procès-verbal du conseil de faculté du 23 mars 2026 (projet de cadrage IA en master)",
+    "url": "https://www.droit.univ-artois.fr/sites/default/files/2026-06/pv%20du%2023%20mars%202026.pdf",
+    "doc_type": "note",
+    "date_publication_officielle": "2026-03-01",
+    "scope": "departement",
+    "departement_raw": "Faculté de droit",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Annonce d'un futur document de cadrage ; aucun texte adopté trouvé.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U132"
+   },
+   "fichier": "documents/U132_universite-d-artois.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "A001",
+   "champs": {
+    "institution_name": "Institut catholique de Paris",
+    "pays": "FR",
+    "titre": "Guide d'accompagnement à la formation doctorale 2025-2026",
+    "url": "https://www.icp.fr/medias/fichier/guide-ced-_1777470525636-pdf",
+    "doc_type": "guide",
+    "date_publication_officielle": "2025",
+    "scope": "departement",
+    "departement_raw": "Collège des écoles doctorales",
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Établissement privé : tout usage repéré de l'IA pour écrire la thèse invalide la soutenance.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), A001"
+   },
+   "fichier": "documents/A001_institut-catholique-de-paris.pdf",
+   "doctorat": "oui"
+  },
+  {
+   "id_recensement": "A003",
+   "champs": {
+    "institution_name": "Sciences Po Grenoble",
+    "pays": "FR",
+    "titre": "Charte intelligence artificielle 2024",
+    "url": "https://www.sciencespo-grenoble.fr/sites/default/files/2024-07/Charte%20Intelligence%20artificielle%202024-1.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2024-03-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Approuvée par le CA du 12/03/2024.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), A003"
+   },
+   "fichier": "documents/A003_sciences-po-grenoble.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "A004",
+   "champs": {
+    "institution_name": "Groupe ISAE",
+    "pays": "FR",
+    "titre": "Charte IA du Groupe ISAE (v2.3)",
+    "url": "https://www.ecole-air-espace.fr/wp-content/uploads/2026/04/20250626-charte_ia_gisae-v2.3-1.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-06-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "École d'ingénieurs.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), A004"
+   },
+   "fichier": "documents/A004_groupe-isae.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "A005",
+   "champs": {
+    "institution_name": "Sciences Po",
+    "pays": "FR",
+    "titre": "La doctrine de Sciences Po sur l'intelligence artificielle",
+    "url": "https://www.sciencespo.fr/fr/actualites/doctrine-intelligence-artificielle-a-sciences-po/",
+    "doc_type": "cadre",
+    "date_publication_officielle": "2025",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "IA encadrée et non interdite ; l'étudiant documente son usage ; cadre enseignants applicable en septembre 2026.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), A005"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "A006",
+   "champs": {
+    "institution_name": "Sciences Po",
+    "pays": "FR",
+    "titre": "Encadrement de l'usage de ChatGPT (interdiction sauf usage pédagogique autorisé)",
+    "url": "https://www.rtbf.be/article/france-sciences-po-interdit-a-ses-etudiants-d-utiliser-chatgpt-sous-peine-de-sanctions-11143564",
+    "doc_type": "note",
+    "date_publication_officielle": "2023-01-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "academic_institution",
+    "issuer_organisation": null,
+    "summary_short": "Connue par la presse ; remplacée par la doctrine de 2025.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), A006"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "N001",
+   "champs": {
+    "institution_name": "MESR (DGESIP) et projets DemoES",
+    "pays": "FR",
+    "titre": "IA générative et ESR : propositions de charte et guides (version du 27/09/2025)",
+    "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-10/charte-d-usages-et-bonnes-pratiques-de-l-ia-des-projets-demoes--38023.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-09-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "public_authority",
+    "issuer_organisation": "MESR (DGESIP) et projets DemoES",
+    "summary_short": "Quatre principes : curiosité, transparence, précaution, parcimonie ; base de plusieurs chartes universitaires.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), N001"
+   },
+   "fichier": "documents/N001_mesr-dgesip-et-projets-demoes.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "N002",
+   "champs": {
+    "institution_name": "DemoES",
+    "pays": "FR",
+    "titre": "Charte et bonnes pratiques IA (version du 29 mars 2025)",
+    "url": "https://www.demoes-pro3.fr/wp-content/uploads/2025/03/Charte-et-bonnes-pratiques-IA-29-mars-2025.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2025-03-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "public_authority",
+    "issuer_organisation": "DemoES",
+    "summary_short": "Version de travail de la charte-type.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), N002"
+   },
+   "fichier": "documents/N002_demoes.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "N003",
+   "champs": {
+    "institution_name": "MESR",
+    "pays": "FR",
+    "titre": "Intelligence artificielle et enseignement supérieur : formation, structuration et appropriation par la société (rapport)",
+    "url": "https://www.enseignementsup-recherche.gouv.fr/sites/default/files/2025-07/rapport-intelligence-artificielle-et-enseignement-sup-rieur-formation-structuration-et-appropriation-par-la-soci-t--37540.pdf",
+    "doc_type": "rapport",
+    "date_publication_officielle": "2025-07-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "public_authority",
+    "issuer_organisation": "MESR",
+    "summary_short": "Recommande une charte des usages dans chaque établissement ; titre reconstitué depuis l'URL.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), N003"
+   },
+   "fichier": "documents/N003_mesr.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "N005",
+   "champs": {
+    "institution_name": "DGESIP et France Universités",
+    "pays": "FR",
+    "titre": "Analyser l'impact de l'IA sur les pratiques et dispositifs d'enseignement supérieur",
+    "url": "https://www.campusmatin.com/file/c9a281e3658500b8e302001cba974cbe/coreale-analyser-impact-ia-pratiques-dispositifs-enseignement-superieur.pdf",
+    "doc_type": "rapport",
+    "date_publication_officielle": "2025-02-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "public_authority",
+    "issuer_organisation": "DGESIP et France Universités",
+    "summary_short": "Seul document trouvé portant la marque France Universités.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), N005"
+   },
+   "fichier": "documents/N005_dgesip-et-france-universites.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "N007",
+   "champs": {
+    "institution_name": "Ofis (Hcéres)",
+    "pays": "FR",
+    "titre": "Infolettre n°10 (février 2024) : IA, les filigranes au service de l'intégrité scientifique",
+    "url": "https://www.enssib.fr/bibliotheque-numerique/documents/71866-infolettre-de-l-ofis-n-10-fevrier-2024.pdf",
+    "doc_type": "note",
+    "date_publication_officielle": "2024-02-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "public_authority",
+    "issuer_organisation": "Ofis (Hcéres)",
+    "summary_short": "L'usage déclaré n'est pas un problème en soi ; aucun détecteur fiable.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), N007"
+   },
+   "fichier": "documents/N007_ofis-hceres.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "N008",
+   "champs": {
+    "institution_name": "CNPEN (CCNE)",
+    "pays": "FR",
+    "titre": "Avis 7 : systèmes d'intelligence artificielle générative, enjeux d'éthique",
+    "url": "https://www.ccne-ethique.fr/sites/default/files/2023-07/CNPEN-Avis7-%20SIAgen-enjeux%20d%27e%CC%81thique-2023-07-04-web.pdf",
+    "doc_type": "note",
+    "date_publication_officielle": "2023-07-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "public_authority",
+    "issuer_organisation": "CNPEN (CCNE)",
+    "summary_short": "22 préconisations, souvent citées par les chartes.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), N008"
+   },
+   "fichier": "documents/N008_cnpen-ccne.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "N009",
+   "champs": {
+    "institution_name": "ANR",
+    "pays": "FR",
+    "titre": "Charte IA déposants et évaluateurs",
+    "url": "https://anr.fr/fileadmin/documents/2026/ANR-Charte-IA-deposants-evaluateurs-10062026.pdf",
+    "doc_type": "charte",
+    "date_publication_officielle": "2026-06-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "public_authority",
+    "issuer_organisation": "ANR",
+    "summary_short": "Responsabilité, transparence, sécurité des données, sobriété.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), N009"
+   },
+   "fichier": "documents/N009_anr.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "N010",
+   "champs": {
+    "institution_name": "Amue",
+    "pays": "FR",
+    "titre": "IA et enseignement supérieur : quels enjeux et impacts ?",
+    "url": "https://ccn.unistra.fr/websites/ccn/documentation/IA-Technologie/71778-ia-et-enseignement-superieur-quels-enjeux-et-impacts.pdf",
+    "doc_type": "rapport",
+    "date_publication_officielle": "2024-01-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "public_authority",
+    "issuer_organisation": "Amue",
+    "summary_short": "Recommande une charte IA comparable à la charte informatique ; copie hébergée à Strasbourg.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), N010"
+   },
+   "fichier": "documents/N010_amue.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "N011",
+   "champs": {
+    "institution_name": "CEFDG",
+    "pays": "FR",
+    "titre": "La place de l'intelligence artificielle dans l'évaluation des établissements et des formations en gestion : quelques recommandations",
+    "url": "https://www.cefdg.fr/wp-content/uploads/2026/06/CEFDG_RecommandationsIA.pdf",
+    "doc_type": "lignes_directrices",
+    "date_publication_officielle": "2026-06-01",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "public_authority",
+    "issuer_organisation": "CEFDG",
+    "summary_short": "Titre exact à confirmer.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), N011"
+   },
+   "fichier": "documents/N011_cefdg.pdf",
+   "doctorat": "non"
+  },
+  {
+   "id_recensement": "N012",
+   "champs": {
+    "institution_name": "DINUM",
+    "pays": "FR",
+    "titre": "Portail des chartes IA dans l'administration",
+    "url": "https://ia.numerique.gouv.fr/ressources/portail-des-chartes-ia-dans-ladministration/",
+    "doc_type": "autre",
+    "date_publication_officielle": "2025",
+    "scope": "institution",
+    "departement_raw": null,
+    "issuer_category": "public_authority",
+    "issuer_organisation": "DINUM",
+    "summary_short": "Recense notamment Lille, Clermont Auvergne, Lorraine.",
+    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), N012"
+   },
+   "fichier": "",
+   "doctorat": "non"
+  }
+ ],
+ "deja_presents": [
+  "U001",
+  "U007",
+  "U013",
+  "U015",
+  "U055",
+  "U058",
+  "U063",
+  "U065",
+  "U070",
+  "U080",
+  "U081"
+ ]
+}

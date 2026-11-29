@@ -22,7 +22,7 @@ Recensement des textes publiés depuis janvier 2023 par les universités frança
 Les chiffres à jour sont en tête de `TABLEAU.md` (régénéré à chaque téléchargement). Au 11 novembre 2026 :
 
 - 143 documents : 125 émanant de 70 universités ou établissements universitaires (établissement, composante ou école doctorale), 6 d'autres établissements d'enseignement supérieur, 12 cadres nationaux.
-- Doctorat : 12 documents propres au doctorat, 19 qui le couvrent en partie.
+- Doctorat : 12 documents propres au doctorat (11 universitaires, plus le guide de l'Institut catholique de Paris, établissement privé), 19 qui le couvrent en partie (18 universitaires).
 - 119 documents téléchargés dans `documents/` (PDF, pages HTML, un .docx), dont 106 lus et contrôlés (titre, date, passage sur l'IA). Le texte des deux premières pages de chaque PDF est dans `documents/_texte/`.
 - 5 documents retirés après lecture car hors sujet ou en doublon (`scripts/exclus.txt`).
 
