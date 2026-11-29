@@ -1,25 +1,6 @@
 {
  "a_creer": [
   {
-   "id_recensement": "U001",
-   "champs": {
-    "institution_name": "Sorbonne Université",
-    "pays": "FR",
-    "titre": "Usage de l'IA à Sorbonne Université : le guide pratique",
-    "url": "https://www.sorbonne-universite.fr/actualites/usage-de-lia-sorbonne-universite-le-guide-pratique",
-    "doc_type": "guide",
-    "date_publication_officielle": "2026",
-    "scope": "institution",
-    "departement_raw": null,
-    "issuer_category": "academic_institution",
-    "issuer_organisation": null,
-    "summary_short": "Guide pour analyser ses usages, comprendre les risques et trouver des ressources.",
-    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U001"
-   },
-   "fichier": "",
-   "doctorat": "non"
-  },
-  {
    "id_recensement": "U002",
    "champs": {
     "institution_name": "Sorbonne Université",
@@ -153,25 +134,6 @@
    "doctorat": "oui"
   },
   {
-   "id_recensement": "U013",
-   "champs": {
-    "institution_name": "Université Paris-Panthéon-Assas",
-    "pays": "FR",
-    "titre": "Engagement étudiant IA",
-    "url": "https://assas-universite.fr/sites/default/files/ifp/engagement_etudiant_ia_ifp-07102025.pdf",
-    "doc_type": "note",
-    "date_publication_officielle": "2025-10-01",
-    "scope": "departement",
-    "departement_raw": "Institut français de presse",
-    "issuer_category": "academic_institution",
-    "issuer_organisation": null,
-    "summary_short": "Engagement signé : l'IAG sert d'appui et ne produit pas le devoir.",
-    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U013"
-   },
-   "fichier": "documents/U013_universite-paris-pantheon-assas.pdf",
-   "doctorat": "non"
-  },
-  {
    "id_recensement": "U014",
    "champs": {
     "institution_name": "Université Paris-Panthéon-Assas",
@@ -188,25 +150,6 @@
     "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U014"
    },
    "fichier": "documents/U014_universite-paris-pantheon-assas.pdf",
-   "doctorat": "non"
-  },
-  {
-   "id_recensement": "U015",
-   "champs": {
-    "institution_name": "Université Sorbonne Nouvelle",
-    "pays": "FR",
-    "titre": "Pour un usage intègre et responsable de l'IA dans les études universitaires (V1)",
-    "url": "https://apui.univ-avignon.fr/BlogApui/wp-content/uploads/2025/03/Guide-de-lIA_USN_2024_2025.pdf",
-    "doc_type": "guide",
-    "date_publication_officielle": "2025-02-01",
-    "scope": "institution",
-    "departement_raw": null,
-    "issuer_category": "academic_institution",
-    "issuer_organisation": null,
-    "summary_short": "Contexte, risques, FAQ, check-list ; PDF hébergé par Avignon, source officielle à confirmer.",
-    "reason": "Import du recensement des chartes IA des universités françaises (DoctorIA), U015"
-   },
-   "fichier": "documents/U015_universite-sorbonne-nouvelle.pdf",
    "doctorat": "non"
   },
   {
@@ -2111,7 +2054,10 @@
   }
  ],
  "deja_presents": [
+  "U001",
   "U007",
+  "U013",
+  "U015",
   "U055",
   "U058",
   "U063",
