@@ -21,7 +21,7 @@ Calculs faits sur `recensement.csv`. Les comptages par établissement sont faits
 | Documents recensés (tous émetteurs) | 143 |
 | Documents émanant d'universités ou d'établissements universitaires | 125, issus de 70 établissements |
 | Établissements avec un cadre IA adopté au niveau central (charte, cadre, principes ou lignes directrices) | 29 confirmés, plus 4 seulement cités (Rennes, Gustave Eiffel, Lyon 1, Nouvelle-Calédonie) |
-| Documents universitaires visant spécifiquement le doctorat | 11 (9 %), dans 8 établissements |
+| Documents universitaires visant spécifiquement le doctorat | 11 (9 %), dans 8 établissements ; 12 en comptant l'Institut catholique de Paris (privé) |
 | Documents qui couvrent le doctorat en partie (volet recherche, mention des doctorants) | 18 |
 | Textes doctoraux normatifs | 5 : ED 565 Paris 1 ([U008](documents/U008_universite-paris-1-pantheon-sorbonne.pdf)), ED 441 Paris 1 ([U009](documents/U009_universite-paris-1-pantheon-sorbonne.docx)), PSL ([U033](documents/U033_universite-psl.pdf)), EHESS ([U040](documents/U040_ehess.pdf)), ED 642 VAAME ([U066](documents/U066_etablissements-doctoraux-des-pays-de-la-.pdf)) |
 | Chartes du doctorat intégrant une section IA | 3 : ED de droit de la Sorbonne (2024), EHESS (2025), PSL (2026) |
@@ -64,7 +64,7 @@ C'est la règle la plus partagée. Le degré de précision demandé varie selon 
 
 Le fondement souvent cité est le code de conduite européen pour l'intégrité de la recherche, révisé en juin 2023. Selon l'Ofis et Clermont Auvergne, il considère que cacher l'usage de l'IA constitue un manquement à l'intégrité ([N006](documents/N006_ofis-hceres.pdf), [U080](documents/U080_universite-clermont-auvergne.pdf)).
 
-Orléans prévoit une exception : si l'IA a seulement servi à trouver des informations, il faut citer les sources vérifiées et non l'IA. La mention de l'IA s'impose dès qu'une partie du texte généré est reprise ([U065](documents/U065_universite-d-orleans.pdf)).
+Orléans demande de signaler tout texte généré par un mécanisme de citation classique, mais prévoit une exception : l'obligation « peut être levée » pour une « simple traduction » ou une « amélioration du niveau de langue sans apport des changements sur le fond » ([U065](documents/U065_universite-d-orleans.pdf)).
 
 ### 2. Rédiger le manuscrit
 
@@ -72,9 +72,9 @@ C'est le point de désaccord principal, avec quatre positions :
 
 | Position | Établissements | Formulation |
 |---|---|---|
-| Interdiction de toute rédaction par IA | Institut catholique de Paris (privé) ; Bordeaux Montaigne (recherche, du master au doctorat) | ICP : l'écrit de thèse « ne sera pas produit par une IA, ni en totalité, ni en partie » ; tout usage repéré « invalide la soutenance » ([A001](documents/A001_institut-catholique-de-paris.pdf)). Bordeaux Montaigne : « aucune phrase, aucune image, aucun son », rien d'une thèse « ne doit avoir été écrit par une IA » ([U110](https://www.u-bordeaux-montaigne.fr/fr/universite/nos-engagements/usage-de-l-intelligence-artificielle.html)) |
+| Interdiction de toute rédaction par IA | Institut catholique de Paris (privé) ; Bordeaux Montaigne (recherche, du master au doctorat) | ICP : l'écrit de thèse « ne sera pas produit [par] une IA, ni en totalité, ni en partie » ; tout usage repéré « invalide la soutenance » ([A001](documents/A001_institut-catholique-de-paris.pdf)). Bordeaux Montaigne : « aucune phrase, aucune image, aucun son », rien d'une thèse « ne doit avoir été écrit par une IA » ([U110](https://www.u-bordeaux-montaigne.fr/fr/universite/nos-engagements/usage-de-l-intelligence-artificielle.html)) |
 | Seuil quantitatif | ED 441 Paris 1 | Une « part importante » de texte généré rend la thèse non conforme ([U009](documents/U009_universite-paris-1-pantheon-sorbonne.docx)) |
-| Accord préalable de l'encadrement | ED 642 VAAME (Pays de la Loire) ; EHESS | VAAME : « toute utilisation de l'IA générative par le doctorant doit faire l'objet d'un accord préalable » avec ses encadrants ([U066](documents/U066_etablissements-doctoraux-des-pays-de-la-.pdf)). EHESS : usage « dans le respect des consignes données par le directeur ou la directrice de thèse » ([U040](documents/U040_ehess.pdf)) |
+| Accord préalable de l'encadrement | ED 642 VAAME (Pays de la Loire) ; EHESS | VAAME : « toute utilisation de l'IA générative par le.a doctorant.e doit faire l'objet d'un accord préalable entre le.a doctorant.e et ses encadrants » ([U066](documents/U066_etablissements-doctoraux-des-pays-de-la-.pdf)). EHESS : usage « dans le respect des consignes données par le directeur ou la directrice de thèse » ([U040](documents/U040_ehess.pdf)) |
 | Assistance permise, substitution exclue | Paris-Saclay ; PSL ; ED de droit de la Sorbonne | Paris-Saclay : reformuler, corriger, structurer, traduire en relisant, oui ; générer un manuscrit complet, non. Si l'IA a rédigé, « le doctorant ne peut prétendre être l'auteur » ([U029](documents/U029_universite-paris-saclay.pdf)) |
 
 Deux règles pratiques reviennent souvent. Paris-Saclay : « N'utilisez jamais dans un manuscrit une phrase que vous ne pourriez pas défendre devant votre jury de thèse » ([U029](documents/U029_universite-paris-saclay.pdf)). Bordeaux Montaigne fournit trois questions à se poser avant tout usage d'assistance ; la première porte sur le consentement des auteurs des données ([U110](https://www.u-bordeaux-montaigne.fr/fr/universite/nos-engagements/usage-de-l-intelligence-artificielle.html)).
@@ -109,20 +109,20 @@ Tous les textes mettent en garde contre les hallucinations, en particulier les f
 
 C'est le deuxième point de consensus. Il ne faut pas confier à une IA publique des données personnelles, des manuscrits non publiés, des contrats industriels ou des rapports d'évaluation.
 
-- **Paris-Saclay :** « Si vous ne pouvez pas envoyer le document à un inconnu sur internet, ne l'envoyez pas à un LLM public » ([U029](documents/U029_universite-paris-saclay.pdf)).
+- **Paris-Saclay :** « Si vous ne pouvez pas envoyer le document à un inconnu sur internet, ne l'envoyez pas à [un] LLM public » ([U029](documents/U029_universite-paris-saclay.pdf)).
 - **ICP :** une invention non encore protégée, soumise à une IA, risque de faire perdre ses droits à son auteur ([A001](documents/A001_institut-catholique-de-paris.pdf)).
 - **Bordeaux Montaigne :** il est impossible d'utiliser une IA publique pour expertiser un article sans le consentement de ses auteurs ([U110](https://www.u-bordeaux-montaigne.fr/fr/universite/nos-engagements/usage-de-l-intelligence-artificielle.html)).
 
 ### 7. Contrôle, détection et sanctions
 
-- **Sanctions prévues par les textes doctoraux.** Le doctorant peut être renvoyé devant la commission disciplinaire et le référent intégrité (ED 441), devant un conseil de discipline avec invalidation de la soutenance (ICP), ou voir sa thèse d'exercice déclarée non recevable si l'IA n'a pas été déclarée (pharmacie de Montpellier).
+- **Sanctions prévues par les textes doctoraux.** Le doctorant peut être renvoyé devant la commission disciplinaire et le référent intégrité (ED 441), devant un conseil de discipline avec invalidation de la soutenance (ICP), ou voir la direction refuser la recevabilité de sa thèse d'exercice en cas de manquement grave aux consignes (pharmacie de Montpellier).
 - **IA n'égale pas plagiat.** L'ED de droit de la Sorbonne refuse d'assimiler l'IA au plagiat : la première est un outil, le second relève de la contrefaçon ([U008](documents/U008_universite-paris-1-pantheon-sorbonne.pdf)).
 - **Un cas réel en Normandie.** Un rapporteur a soupçonné un usage de ChatGPT. Compilatio puis GPTZero ont été employés, et la doctorante a reconnu une aide à la reformulation. L'école doctorale a demandé une page de déclaration en début de thèse, sans signalement au référent intégrité. Le collège doctoral juge qu'une vérification des manuscrits avant leur envoi aux rapporteurs serait une bonne pratique ([U120](documents/U120_normandie-universite.pdf)).
-- **La fiabilité des détecteurs est contestée.** L'Université de Bordeaux les déconseille ([U068](documents/U068_universite-de-bordeaux.pdf)), et des enseignants de Rennes 2 constatent des faux positifs ([U101](documents/U101_universite-rennes-2.pdf)).
+- **La fiabilité des détecteurs est contestée.** L'Université de Bordeaux ne les recommande pas, les jugeant trop faciles à mettre en échec ([U068](documents/U068_universite-de-bordeaux.pdf)). Lors d'un débat en CFVU à Rennes 2, une intervenante relève qu'ils « détectent parfois un usage de l'IA là où il n'y en a pas » ([U101](documents/U101_universite-rennes-2.pdf)).
 
 ### 8. Formation
 
-- **Formations doctorales spécifiques :** support « Faire un doctorat à l'ère des LLM » à Paris-Saclay ([U029](documents/U029_universite-paris-saclay.pdf), [U030](documents/U030_universite-paris-saclay.pdf)), cours de 10 heures « Utilisation responsable de l'IA dans le travail de thèse » à l'ED 262 de Paris Cité ([U123](https://ed262.u-paris.fr/wp-content/uploads/sites/8/2025/10/ED262_FD_2025-26.pdf)), conférence à la journée d'accueil des doctorants de l'UBFC ([U121](documents/U121_universite-bourgogne-europe-ubfc.pdf)).
+- **Formations doctorales spécifiques :** support « Faire un doctorat à l'ère des LLM » à Paris-Saclay ([U029](documents/U029_universite-paris-saclay.pdf), [U030](documents/U030_universite-paris-saclay.pdf)), conférence à la journée d'accueil des doctorants de l'UBFC ([U121](documents/U121_universite-bourgogne-europe-ubfc.pdf)).
 - **Lien avec la formation à l'intégrité :** PSL rattache sa déclaration à la formation doctorale obligatoire à l'éthique et à l'intégrité scientifique ([U033](documents/U033_universite-psl.pdf)).
 
 ## Comparaison des principaux textes doctoraux
@@ -171,7 +171,6 @@ Le recensement complet (143 documents), les copies des documents et cette synth�
 - [ED 642 VAAME, règlement intérieur du 5 décembre 2025](documents/U066_etablissements-doctoraux-des-pays-de-la-.pdf), copie dans le dépôt ([source d'origine](https://ed-vaame.doctorat-paysdelaloire.fr/medias/fichier/ri-conseil-maj-du-5-decembre-2025_1770642789567?INLINE=FALSE))
 - [Université Paris-Saclay, Faire un doctorat à l'ère des LLM](documents/U029_universite-paris-saclay.pdf), copie dans le dépôt ([source d'origine](https://www.universite-paris-saclay.fr/sites/default/files/2026-09/presentation_usage_de_lia_doctorat_0.pdf))
 - [Normandie Université, compte rendu du collège des écoles doctorales du 19 mai 2025](documents/U120_normandie-universite.pdf), copie dans le dépôt ([source d'origine](https://www.normandie-univ.fr/wp-content/uploads/sites/72/2025/06/CR-CED-du-19-mai-2025.pdf))
-- [Université Paris Cité, ED 262, programme de formation 2025-2026](https://ed262.u-paris.fr/wp-content/uploads/sites/8/2025/10/ED262_FD_2025-26.pdf)
 - [Collège doctoral UBFC, Artificial intelligence in doctoral research](documents/U121_universite-bourgogne-europe-ubfc.pdf), copie dans le dépôt ([source d'origine](https://collegedoctoral.ubfc.fr/wp-content/uploads/sites/41/2025/12/Conference-O.-Narsis_compressed.pdf))
 - [Institut catholique de Paris, Guide d'accompagnement à la formation doctorale 2025-2026](documents/A001_institut-catholique-de-paris.pdf), copie dans le dépôt ([source d'origine](https://www.icp.fr/medias/fichier/guide-ced-_1777470525636-pdf))
 

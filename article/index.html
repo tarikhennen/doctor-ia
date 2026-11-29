@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>L'IA en doctorat</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<meta name="author" content="Tarik Hennen">
 <meta name="description" content="Synthèse des dispositions adoptées par les universités françaises entre 2023 et 2026 sur l'usage de l'IA générative en doctorat, à partir d'un recensement de 143 documents.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -251,6 +252,8 @@ table.mx { border-collapse: collapse; width: 100%; min-width: 860px; font-size: 
 .card { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 32px; }
 .card h3 { margin-top: 0; font-family: var(--font-display); font-weight: 400; font-size: 22px; }
 .card p { font-size: 15px; color: var(--fg-2); margin: 0; }
+.card ul { margin: 16px 0 0; padding-left: 20px; font-size: 15px; color: var(--fg-2); display: grid; gap: 8px; }
+.card .who-lbl { font-size: 12px; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; color: var(--accent-text); margin: 0 0 8px; }
 
 /* Sources */
 .sources ol { padding-left: 32px; margin: 0; display: grid; gap: 8px; font-size: 15px; color: var(--fg-2); }
@@ -282,6 +285,7 @@ footer.end a { color: var(--accent); }
     <h1>L'usage de l'IA en doctorat dans les universités françaises</h1>
     <p class="dek">Synthèse des dispositions adoptées entre 2023 et 2026. Ce que les chartes, écoles doctorales et collèges doctoraux demandent aux doctorants, et ce qu'ils laissent encore de côté.</p>
     <div class="meta">
+      <span>Par <strong>Tarik Hennen</strong></span>
       <span>État au <strong>11 novembre 2026</strong></span>
       <span>Corpus : <strong>143 documents</strong></span>
       <span>Données ouvertes : <a href="#s25">recensement complet</a></span>
@@ -293,7 +297,7 @@ footer.end a { color: var(--accent); }
   <div class="wrap stats-grid">
     <div><div class="stat-num">143</div><div class="stat-txt">documents recensés sur l'IA, publiés depuis janvier 2023</div></div>
     <div><div class="stat-num">70</div><div class="stat-txt">universités ou établissements universitaires à l'origine de 125 d'entre eux</div></div>
-    <div><div class="stat-num"><em>11</em></div><div class="stat-txt">textes universitaires propres au doctorat, soit 9 % du corpus universitaire</div></div>
+    <div><div class="stat-num"><em>11</em></div><div class="stat-txt">textes universitaires propres au doctorat (9 %), 12 en comptant l'Institut catholique de Paris</div></div>
     <div><div class="stat-num">5</div><div class="stat-txt">textes doctoraux à valeur normative : chartes, règlement intérieur, formulaire</div></div>
   </div>
 </div>
@@ -304,7 +308,7 @@ footer.end a { color: var(--accent); }
     <section aria-labelledby="t-intro">
       <div class="prose">
         <p class="lede">Depuis l'arrivée de ChatGPT fin 2022, les universités françaises ont publié des dizaines de chartes et de guides sur l'IA générative. La plupart visent la licence et le master. Le doctorat, où l'écrit est à la fois la preuve d'une compétence et une contribution à la connaissance, a été traité plus tard et de façon plus dispersée.</p>
-        <p>Cet article présente les résultats d'un recensement de 143 documents publiés entre janvier 2023 et novembre 2026 : 125 émanent de 70 universités ou établissements universitaires, 6 d'autres établissements d'enseignement supérieur et 12 d'instances nationales<a class="ref" href="#s25">[25]</a>. Parmi eux, 29 traitent du doctorat en tout ou partie. Leurs passages consacrés à l'IA ont été lus dans les documents téléchargés.</p>
+        <p>Cet article présente les résultats d'un recensement de 143 documents publiés entre janvier 2023 et novembre 2026 : 125 émanent de 70 universités ou établissements universitaires, 6 d'autres établissements d'enseignement supérieur et 12 d'instances nationales<a class="ref" href="#s25">[25]</a>. Parmi eux, 29 traitent du doctorat en tout ou partie. Les comptages par établissement portent sur les 125 documents universitaires : l'Institut catholique de Paris, établissement privé, est cité à part. Leurs passages consacrés à l'IA ont été lus dans les documents téléchargés.</p>
         <h2 id="t-intro">Cinq constats</h2>
         <ol class="brief">
           <li><div><strong>Il n'existe pas de cadre national propre au doctorat.</strong> Les références nationales restent générales : la fiche de l'Office français de l'intégrité scientifique (Ofis) de février 2024<a class="ref" href="#s18">[18]</a> et la charte-type DemoES publiée par le ministère en septembre 2025<a class="ref" href="#s19">[19]</a>.</div></li>
@@ -415,7 +419,7 @@ footer.end a { color: var(--accent); }
 
         <h3>Vérifier et protéger les données</h3>
         <p>Tous les textes mettent en garde contre les fausses références. Paris-Saclay résume la règle en deux phrases : « Je lis les articles que je cite », « Je comprends le code que j'exécute »<a class="ref" href="#s6">[6]</a>. Clermont Auvergne proscrit la fabrication de données de recherche, figures comprises, mais admet la génération contrôlée de données synthétiques si elle est mentionnée<a class="ref" href="#s14">[14]</a>.</p>
-        <p>Deuxième point de consensus : ne pas confier à une IA publique des données personnelles, des manuscrits non publiés ou des contrats. « Si vous ne pouvez pas envoyer le document à un inconnu sur internet, ne l'envoyez pas à un LLM public »<a class="ref" href="#s6">[6]</a>. L'Institut catholique de Paris rappelle qu'une invention non protégée soumise à une IA peut faire perdre ses droits à son auteur<a class="ref" href="#s10">[10]</a>.</p>
+        <p>Deuxième point de consensus : ne pas confier à une IA publique des données personnelles, des manuscrits non publiés ou des contrats. « Si vous ne pouvez pas envoyer le document à un inconnu sur internet, ne l'envoyez pas à [un] LLM public »<a class="ref" href="#s6">[6]</a>. L'Institut catholique de Paris rappelle qu'une invention non protégée soumise à une IA peut faire perdre ses droits à son auteur<a class="ref" href="#s10">[10]</a>.</p>
       </div>
     </div>
   </section>
@@ -451,10 +455,10 @@ footer.end a { color: var(--accent); }
         <h3>La direction de thèse fixe parfois le cadre</h3>
         <p>À l'EHESS, l'usage se fait « dans le respect des consignes données par le directeur ou la directrice de thèse »<a class="ref" href="#s2">[2]</a>. L'ED 642 VAAME (Pays de la Loire) exige un accord préalable des encadrants<a class="ref" href="#s5">[5]</a>. La faculté de pharmacie de Montpellier demande au directeur de « veiller à l'intégrité scientifique du travail final »<a class="ref" href="#s17">[17]</a>. La plupart des textes ne disent en revanche <span class="neg">rien</span> de l'usage que la direction de thèse fait elle-même de l'IA, par exemple pour annoter un manuscrit.</p>
         <h3>Sanctions prévues, détection contestée</h3>
-        <p>Les textes doctoraux prévoient un renvoi devant la commission disciplinaire et le référent intégrité (ED 441)<a class="ref" href="#s4">[4]</a>, l'invalidation de la soutenance (ICP)<a class="ref" href="#s10">[10]</a> ou la non-recevabilité d'une thèse d'exercice si l'usage n'a pas été déclaré (pharmacie de Montpellier)<a class="ref" href="#s17">[17]</a>. L'ED de droit de la Sorbonne refuse d'assimiler l'IA au plagiat : la première est un outil, le second relève de la contrefaçon<a class="ref" href="#s3">[3]</a>.</p>
-        <p>Le compte rendu normand relate un cas réel : un rapporteur soupçonne l'usage de ChatGPT, des détecteurs sont employés, la doctorante reconnaît une aide à la reformulation. L'école doctorale demande une page de déclaration en début de thèse, sans signalement au référent intégrité<a class="ref" href="#s7">[7]</a>. La fiabilité des détecteurs reste contestée : l'Université de Bordeaux les déconseille<a class="ref" href="#s26">[26]</a> et des enseignants de Rennes 2 rapportent des faux positifs<a class="ref" href="#s27">[27]</a>.</p>
+        <p>Les textes doctoraux prévoient un renvoi devant la commission disciplinaire et le référent intégrité (ED 441)<a class="ref" href="#s4">[4]</a>, l'invalidation de la soutenance (ICP)<a class="ref" href="#s10">[10]</a> ou, en cas de manquement grave aux consignes, le refus par la direction de la recevabilité de la thèse d'exercice (pharmacie de Montpellier)<a class="ref" href="#s17">[17]</a>. L'ED de droit de la Sorbonne refuse d'assimiler l'IA au plagiat : la première est un outil, le second relève de la contrefaçon<a class="ref" href="#s3">[3]</a>.</p>
+        <p>Le compte rendu normand relate un cas réel : un rapporteur soupçonne l'usage de ChatGPT, des détecteurs sont employés, la doctorante reconnaît une aide à la reformulation. L'école doctorale demande une page de déclaration en début de thèse, sans signalement au référent intégrité<a class="ref" href="#s7">[7]</a>. La fiabilité des détecteurs reste contestée : l'Université de Bordeaux ne les recommande pas, les jugeant trop faciles à mettre en échec<a class="ref" href="#s26">[26]</a>, et lors d'un débat en commission de la formation à Rennes 2, une intervenante a relevé qu'ils « détectent parfois un usage de l'IA là où il n'y en a pas »<a class="ref" href="#s27">[27]</a>.</p>
         <h3>Des formations dédiées apparaissent</h3>
-        <p>Paris-Saclay a publié un support « Faire un doctorat à l'ère des LLM »<a class="ref" href="#s6">[6]</a>. L'ED 262 de Paris Cité propose un cours de 10 heures sur l'utilisation responsable de l'IA dans le travail de thèse<a class="ref" href="#s8">[8]</a>. Le collège doctoral UBFC a consacré une conférence au sujet lors de sa journée d'accueil<a class="ref" href="#s9">[9]</a>. PSL rattache sa déclaration à la formation obligatoire à l'éthique et à l'intégrité scientifique<a class="ref" href="#s1">[1]</a>.</p>
+        <p>Paris-Saclay a publié un support « Faire un doctorat à l'ère des LLM »<a class="ref" href="#s6">[6]</a>. Le collège doctoral UBFC a consacré une conférence au sujet lors de sa journée d'accueil<a class="ref" href="#s9">[9]</a>. PSL rattache sa déclaration à la formation obligatoire à l'éthique et à l'intégrité scientifique<a class="ref" href="#s1">[1]</a>.</p>
         <p>Les textes de 2025 et 2026 ajoutent aussi la sobriété environnementale (Paris-Saclay, Paris 8, Clermont Auvergne, ED de droit de la Sorbonne) et la préférence pour des outils institutionnels ou installés localement.</p>
       </div>
     </section>
@@ -474,6 +478,48 @@ footer.end a { color: var(--accent); }
         <p class="mx-status" id="mx-status" aria-live="polite"></p>
         <figcaption><span class="mx"><span class="y" style="display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--accent);color:#fff;font-size:11px">✓</span></span> disposition présente · <span style="display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;border:1.5px solid var(--accent);color:var(--accent-text);font-size:11px">~</span> recommandée ou évoquée sans obligation · vide : non relevée dans le passage consacré à l'IA. Source : recensement<a class="ref" href="#s25">[25]</a>.</figcaption>
       </figure>
+    </section>
+  </div>
+
+  <div class="wrap">
+    <section aria-labelledby="t-pratique">
+      <div class="prose">
+        <h2 id="t-pratique">Ce que ces textes changent concrètement</h2>
+        <p>Sans cadre commun, les règles les plus partagées dessinent déjà un socle applicable. Les pistes ci-dessous reprennent les dispositions présentes dans au moins deux tiers des textes doctoraux, et comblent les vides relevés plus bas.</p>
+      </div>
+      <div class="cards">
+        <div class="card">
+          <p class="who-lbl">Doctorants</p>
+          <h3>Garder la trace de ses usages</h3>
+          <ul>
+            <li>Identifier les règles qui s'appliquent : charte de l'établissement, charte du doctorat, règlement de l'école doctorale, consignes de la direction.</li>
+            <li>Tenir dès le début un journal : outil, version, date, tâche, et prompts quand ils comptent. PSL et l'EHESS demandent ces éléments au dépôt<a class="ref" href="#s1">[1]</a><a class="ref" href="#s2">[2]</a>.</li>
+            <li>Ne citer que ce qu'on a lu, ne garder aucune phrase qu'on ne pourrait pas défendre devant le jury<a class="ref" href="#s6">[6]</a>.</li>
+            <li>Ne confier à une IA publique ni données personnelles, ni manuscrit inédit, ni résultat non protégé<a class="ref" href="#s10">[10]</a>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <p class="who-lbl">Directions de thèse</p>
+          <h3>Poser le cadre dès la première année</h3>
+          <ul>
+            <li>Écrire quels usages sont admis (correction, traduction, code) et lesquels demandent un accord, comme le prévoit l'ED VAAME<a class="ref" href="#s5">[5]</a>.</li>
+            <li>Dire aussi si l'on utilise soi-même l'IA pour relire ou annoter le manuscrit : presque aucun texte ne le prévoit.</li>
+            <li>Revenir sur le journal des usages à chaque point d'étape, plutôt qu'au dépôt seulement.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <p class="who-lbl">Écoles doctorales</p>
+          <h3>Une clause IA en six points</h3>
+          <ul>
+            <li>Une déclaration obligatoire, dans un format défini.</li>
+            <li>Une position explicite sur la rédaction du manuscrit.</li>
+            <li>Le rappel que le doctorant est seul auteur et responsable.</li>
+            <li>Des règles de confidentialité des données.</li>
+            <li>Une procédure contradictoire en cas de soupçon, sans décision sur la foi d'un seul détecteur.</li>
+            <li>Des règles pour les rapporteurs, le jury et les cotutelles.</li>
+          </ul>
+        </div>
+      </div>
     </section>
   </div>
 
@@ -510,7 +556,7 @@ footer.end a { color: var(--accent); }
 
 <footer class="end">
   <div class="wrap">
-    <p style="margin:0">Recensement, copies des documents et synthèse détaillée : <a href="https://github.com/tarikhennen/doctorIA-article">github.com/tarikhennen/doctorIA-article</a>. État au 11 novembre 2026.</p>
+    <p style="margin:0">Article et recensement : Tarik Hennen. Recensement, copies des documents et synthèse détaillée : <a href="https://github.com/tarikhennen/doctorIA-article">github.com/tarikhennen/doctorIA-article</a>. État au 11 novembre 2026.</p>
   </div>
 </footer>
 
@@ -527,7 +573,6 @@ footer.end a { color: var(--accent); }
     [5, "ED 642 VAAME (Pays de la Loire), règlement intérieur du 5 décembre 2025", "https://ed-vaame.doctorat-paysdelaloire.fr/medias/fichier/ri-conseil-maj-du-5-decembre-2025_1770642789567?INLINE=FALSE"],
     [6, "Université Paris-Saclay, Faire un doctorat à l'ère des LLM : usage responsable de l'IA générative pour la recherche scientifique, 2026", "https://www.universite-paris-saclay.fr/sites/default/files/2026-09/presentation_usage_de_lia_doctorat_0.pdf"],
     [7, "Normandie Université, compte rendu du collège des écoles doctorales du 19 mai 2025", "https://www.normandie-univ.fr/wp-content/uploads/sites/72/2025/06/CR-CED-du-19-mai-2025.pdf"],
-    [8, "Université Paris Cité, ED 262, programme de formation doctorale 2025-2026", "https://ed262.u-paris.fr/wp-content/uploads/sites/8/2025/10/ED262_FD_2025-26.pdf"],
     [9, "Collège doctoral UBFC, Artificial intelligence in doctoral research, 2025", "https://collegedoctoral.ubfc.fr/wp-content/uploads/sites/41/2025/12/Conference-O.-Narsis_compressed.pdf"],
     [10, "Institut catholique de Paris, Guide d'accompagnement à la formation doctorale 2025-2026", "https://www.icp.fr/medias/fichier/guide-ced-_1777470525636-pdf"],
     { g: "Textes d'établissement avec un volet recherche ou doctorat" },
@@ -555,7 +600,7 @@ footer.end a { color: var(--accent); }
   SOURCES.forEach(function (s) {
     if (s.g) { if (open) html += "</ol>"; html += "<h3>" + s.g + "</h3><ol start='" + "__START__" + "'>"; open = true; return; }
     html = html.replace("__START__", s[0]);
-    html += "<li id='s" + s[0] + "'>" + s[1] + ". <a href='" + s[2] + "' target='_blank' rel='noopener'>Consulter</a></li>";
+    html += "<li value='" + s[0] + "' id='s" + s[0] + "'>" + s[1] + ". <a href='" + s[2] + "' target='_blank' rel='noopener'>Consulter</a></li>";
   });
   src.innerHTML = html + "</ol>";
 
@@ -589,12 +634,12 @@ footer.end a { color: var(--accent); }
   /* ---------- Spectrum ---------- */
   var POS = [
     { name: "Interdiction de toute rédaction par IA", who: "Institut catholique de Paris (privé) · Université Bordeaux Montaigne (recherche, du master au doctorat)",
-      q: "L'écrit de thèse ne sera pas produit par une IA, ni en totalité, ni en partie.", src: "Institut catholique de Paris. Tout usage repéré « invalide la soutenance ».", r: 10,
+      q: "L'écrit de thèse ne sera pas produit [par] une IA, ni en totalité, ni en partie.", src: "Institut catholique de Paris. Tout usage repéré « invalide la soutenance ».", r: 10,
       q2: "Aucune phrase, aucune image, aucun son : rien d'une thèse ne doit avoir été écrit par une IA (Bordeaux Montaigne).", r2: 11 },
     { name: "Seuil quantitatif", who: "ED 441 histoire de l'art, Université Paris 1",
       q: "Une part importante de texte généré rend la thèse non conforme.", src: "Formulaire de déclaration signé au dépôt de la thèse.", r: 4 },
     { name: "Accord préalable de l'encadrement", who: "ED 642 VAAME (Pays de la Loire) · EHESS",
-      q: "Toute utilisation de l'IA générative par le doctorant doit faire l'objet d'un accord préalable.", src: "Règlement intérieur de l'ED VAAME. À l'EHESS, l'usage suit les consignes de la direction de thèse.", r: 5 },
+      q: "Toute utilisation de l'IA générative par le.a doctorant.e doit faire l'objet d'un accord préalable entre le.a doctorant.e et ses encadrants.", src: "Règlement intérieur de l'ED VAAME. À l'EHESS, l'usage suit les consignes de la direction de thèse.", r: 5 },
     { name: "Assistance permise, substitution exclue", who: "Université Paris-Saclay · PSL · ED de droit de la Sorbonne",
       q: "N'utilisez jamais dans un manuscrit une phrase que vous ne pourriez pas défendre devant votre jury de thèse.", src: "Paris-Saclay : reformuler, corriger, structurer, traduire en relisant, oui. Générer un manuscrit complet, non.", r: 6 }
   ];
